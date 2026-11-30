@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import OpenInApp from "../components/OpenInApp.astro";
+---
+
+<Base title={"Upcoming releases"} description={"Upcoming game releases with countdowns and release-day reminders in UTG."} path="/upcoming" bannerFromLocation>
+  <OpenInApp kind="screen" screen="upcoming"
+    icon="🗓️"
+    title="Upcoming releases"
+    lede="Every big launch in one calendar, with countdowns, Live Activities and a reminder on release day."
+    rail="soon"
+    railKicker="Next 14 days"
+    railTitle="Launching soon" />
+</Base>

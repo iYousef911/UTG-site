@@ -3,15 +3,9 @@ import Base from "../layouts/Base.astro";
 import OpenInApp from "../components/OpenInApp.astro";
 ---
 
-<Base
-  title="Events"
-  description="Open events in UTG – Up To Game Pro."
-  path="/events"
->
-  <OpenInApp
-    kind="screen"
-    screen="events"
+<Base title={"Events"} description={"Gaming events and showcases in UTG."} path="/events" bannerFromLocation>
+  <OpenInApp kind="screen" screen="events"
+    icon="📺"
     title="Events"
-    lede="Events list in the app. This page is the web fallback."
-  />
+    lede="Showcases, Directs and gaming events with times in your time zone and a reminder before they start." />
 </Base>

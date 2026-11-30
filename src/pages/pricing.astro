@@ -1,111 +1,92 @@
 ---
 import Base from "../layouts/Base.astro";
 import StoreBadge from "../components/StoreBadge.astro";
+import Faq from "../components/Faq.astro";
 import { PRICES } from "../config";
+
+const rows: [string, string, string][] = [
+  ["Browse 300k+ games, game pages, trailers, reviews", "✓", "✓"],
+  ["Search, Discover, Clips, news and events", "✓", "✓"],
+  ["Follow games", "3 games", "Unlimited"],
+  ["Widgets, Live Activities, Apple Watch", "✓", "✓"],
+  ["Hot Deals and store price comparison", "✓", "✓"],
+  ["Alert the morning a followed game launches", "—", "✓"],
+  ["Historical low, price history, Buy or Wait", "—", "✓"],
+  ["Free games, Epic promotions, Game Pass", "—", "✓"],
+  ["AI recommendations", "Limited free tries", "Unlimited"],
+  ["iCloud collections, optional account", "✓", "✓"],
+  ["Ads", "Some", "None"],
+];
+
+const plans = [
+  { ...PRICES[2], note: "Best value · about $0.83/month", featured: true },
+  { ...PRICES[1], note: "Cancel anytime", featured: false },
+  { ...PRICES[0], note: "Try it for a week", featured: false },
+];
+
+const faqs = [
+  { q: "How do I subscribe?", a: "Inside the app, from any Pro+ screen. There's no checkout on this website — Apple handles payment and we never see your card." },
+  { q: "How do I cancel?", a: "iOS Settings → [your name] → Subscriptions → UTG Pro+ → Cancel Subscription. You keep Pro+ until the end of the period you paid for. Deleting the app does not cancel billing." },
+  { q: "I reinstalled the app. How do I get Pro+ back?", a: "Open the paywall and tap Restore purchases while signed into the same Apple ID." },
+  { q: "Is there a free trial?", a: "When Apple offers an introductory trial for your account, the in-app paywall shows it before you subscribe." },
+];
 ---
 
 <Base
   title="Pricing"
-  description="Free UTG vs UTG Pro+: 3 follows vs unlimited, limited AI vs more AI, Buy/Wait and price history. Apple In-App Purchase. Cancel in Apple ID settings."
+  description="UTG is free. UTG Pro+ adds unlimited follows, launch-morning alerts, historical-low price tools, free games and unlimited AI picks. From $0.99/month via Apple."
   path="/pricing"
   current="/pricing"
 >
-  <div class="wrap page-hero">
+  <section class="wrap page-hero">
     <p class="kicker">Pricing</p>
-    <h1>Free watchlist. Pro+ when three is not enough.</h1>
-    <p>No checkout on this website. UTG Pro+ is an Apple In-App Purchase. Cancel in Apple ID settings — not here. We never see your card number.</p>
-  </div>
-
-  <section class="wrap section">
-    <h2>Free vs UTG Pro+</h2>
-    <p class="intro">The in-app paywall is the source of truth if a later version gates something differently. Soft pass: three games is enough.</p>
-    <div style="overflow-x:auto">
-      <table class="compare">
-        <thead>
-          <tr>
-            <th>Feature</th>
-            <th>Free</th>
-            <th>UTG Pro+</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Follow limit</td>
-            <td>3 games</td>
-            <td>Unlimited</td>
-          </tr>
-          <tr>
-            <td>AI advisor + chat</td>
-            <td>Limited free tries</td>
-            <td>More AI after the free tries, while subscribed</td>
-          </tr>
-          <tr>
-            <td>Buy/Wait and price history</td>
-            <td>Not the full tools</td>
-            <td>Full price tools</td>
-          </tr>
-          <tr>
-            <td>IGDB browse, iCloud collections, optional sign-in</td>
-            <td>Included</td>
-            <td>Included</td>
-          </tr>
-          <tr>
-            <td>Epic / Game Pass / giveaways scan</td>
-            <td>Included</td>
-            <td>Included</td>
-          </tr>
-          <tr>
-            <td>Widgets + Apple Watch countdown</td>
-            <td>Included</td>
-            <td>Included</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="fine">We do <strong>not</strong> claim that Pro+ is ad-free. Ads, if shown, follow the <a href="/privacy">Privacy Policy</a> (including Google Mobile Ads and ATT).</p>
+    <h1>Free to use. <span class="gradient-text">Pro+ when you want more.</span></h1>
+    <p>Everything you need to follow three games is free, forever. Pro+ removes the limits. Billed by Apple — cancel anytime.</p>
   </section>
 
   <section class="wrap section">
-    <h2>What Apple bills</h2>
-    <p class="intro">
-      Apple’s storefront is the source of truth. The amount you pay is whatever Apple shows for your country — it can differ from these typical US and Saudi figures. The SKU digits match the usual US tiers.
-    </p>
-    <div style="overflow-x:auto">
+    <div class="plan-grid">
+      {
+        plans.map((p) => (
+          <article class={`plan${p.featured ? " plan-featured" : ""}`}>
+            {p.featured && <span class="plan-flag">Most popular</span>}
+            <h2>{p.length}</h2>
+            <p class="plan-price">{p.usd}<span>/{p.length === "Annual" ? "year" : p.length === "Monthly" ? "month" : "week"}</span></p>
+            <p class="plan-local">{p.sar} in Saudi Arabia</p>
+            <p class="fine">{p.note}</p>
+          </article>
+        ))
+      }
+    </div>
+    <p class="fine" style="margin-top:1rem">Typical US and Saudi prices. Apple shows the exact price for your country before you confirm.</p>
+  </section>
+
+  <section class="wrap section">
+    <h2>Free vs Pro+</h2>
+    <div style="overflow-x:auto;margin-top:1.4rem">
       <table class="compare">
-        <thead>
-          <tr>
-            <th>Length</th>
-            <th>Product ID</th>
-            <th>Typical US</th>
-            <th>Typical Saudi (SAR)</th>
-          </tr>
-        </thead>
+        <thead><tr><th>Feature</th><th>Free</th><th>UTG Pro+</th></tr></thead>
         <tbody>
-          {
-            PRICES.map((plan) => (
-              <tr>
-                <td>{plan.length}</td>
-                <td><code>{plan.id}</code></td>
-                <td>{plan.usd}</td>
-                <td>{plan.sar}</td>
-              </tr>
-            ))
-          }
+          {rows.map(([f, free, pro]) => (<tr><td>{f}</td><td>{free}</td><td>{pro}</td></tr>))}
         </tbody>
       </table>
     </div>
-    <p class="fine">Typical amounts, not a quote. Confirm in the App Store on your Apple ID before you subscribe.</p>
-    <p>Subscribe or restore inside the app, signed into the Apple ID that should own the purchase.</p>
+    <p class="fine">The in-app paywall is the source of truth if a later version changes what's included.</p>
+  </section>
+
+  <section class="wrap section">
+    <h2>Questions</h2>
+    <Faq items={faqs} />
   </section>
 
   <section class="wrap section">
     <div class="cta-band">
       <div>
-        <h2>How to cancel</h2>
-        <p>iOS Settings → [your name] → Subscriptions → UTG Pro+ → Cancel Subscription. Deleting the app does not cancel billing. Restore is in the app, not on this site.</p>
+        <h2>Start free today</h2>
+        <p>Download UTG, follow your first three games, and upgrade only if you want to.</p>
       </div>
       <StoreBadge source="pricing" />
     </div>
-    <p>Legal: <a href="/terms">Terms of Use (EULA)</a> · <a href="/privacy">Privacy Policy</a> · <a href="/subscription">Subscription Terms</a></p>
+    <p class="fine" style="margin-top:1rem"><a href="/terms">Terms of Use (EULA)</a> · <a href="/privacy">Privacy Policy</a> · <a href="/subscription">Subscription Terms</a></p>
   </section>
 </Base>

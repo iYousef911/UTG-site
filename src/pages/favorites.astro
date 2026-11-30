@@ -3,15 +3,12 @@ import Base from "../layouts/Base.astro";
 import OpenInApp from "../components/OpenInApp.astro";
 ---
 
-<Base
-  title="Favorites"
-  description="Open Favorites in UTG – Up To Game Pro."
-  path="/favorites"
->
-  <OpenInApp
-    kind="screen"
-    screen="favorites"
-    title="Favorites"
-    lede="Your favorites list lives in the app and in iCloud on the device."
-  />
+<Base title={"Your watchlist"} description={"Open your UTG watchlist."} path="/favorites" bannerFromLocation>
+  <OpenInApp kind="screen" screen="favorites"
+    icon="❤️"
+    title="Your watchlist"
+    lede="The games you follow, sorted by release date, with reminders and price alerts."
+    rail="anticipated"
+    railKicker="Ideas"
+    railTitle="Most anticipated" />
 </Base>

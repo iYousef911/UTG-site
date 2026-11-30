@@ -3,15 +3,12 @@ import Base from "../layouts/Base.astro";
 import OpenInApp from "../components/OpenInApp.astro";
 ---
 
-<Base
-  title="Discover"
-  description="Open Discover in UTG – Up To Game Pro. Browse the IGDB catalog in the app."
-  path="/discover"
->
-  <OpenInApp
-    kind="screen"
-    screen="discover"
-    title="Discover"
-    lede="Browse IGDB in the app. This page is the web fallback if UTG is not installed."
-  />
+<Base title={"Discover games"} description={"Browse the IGDB catalog in UTG by platform, genre and release date."} path="/discover" bannerFromLocation>
+  <OpenInApp kind="screen" screen="discover"
+    icon="🧭"
+    title="Discover games"
+    lede="Browse 300,000+ games from IGDB by platform, genre and release window, with ratings, trailers and where to buy."
+    rail="anticipated"
+    railKicker="Live"
+    railTitle="Most anticipated" />
 </Base>

@@ -7,14 +7,20 @@
         "paths": [
           "/game/*",
           "/discover",
+          "/search",
+          "/upcoming",
+          "/play-next",
           "/favorites",
+          "/watchlist",
           "/collections",
+          "/deals",
+          "/deals/*",
+          "/price-watch",
+          "/free-games",
           "/news",
           "/news/*",
           "/events",
-          "/premium",
-          "/deals",
-          "/deals/*"
+          "/premium"
         ],
         "appIDs": [
           "RGSEF8E3RM.com.ya-techno.UTG-SwitUI"
@@ -29,12 +35,44 @@
             "comment": "Discover"
           },
           {
+            "/": "/search",
+            "comment": "Search"
+          },
+          {
+            "/": "/upcoming",
+            "comment": "Upcoming"
+          },
+          {
+            "/": "/play-next",
+            "comment": "Play Next"
+          },
+          {
             "/": "/favorites",
-            "comment": "Favorites"
+            "comment": "Watchlist"
+          },
+          {
+            "/": "/watchlist",
+            "comment": "Watchlist (alias)"
           },
           {
             "/": "/collections",
             "comment": "Collections"
+          },
+          {
+            "/": "/deals",
+            "comment": "Hot Deals"
+          },
+          {
+            "/": "/deals/*",
+            "comment": "Deal"
+          },
+          {
+            "/": "/price-watch",
+            "comment": "Price Watch"
+          },
+          {
+            "/": "/free-games",
+            "comment": "Free Games"
           },
           {
             "/": "/news",
@@ -51,14 +89,6 @@
           {
             "/": "/premium",
             "comment": "UTG Pro+"
-          },
-          {
-            "/": "/deals",
-            "comment": "Deals"
-          },
-          {
-            "/": "/deals/*",
-            "comment": "Deal"
           }
         ]
       }

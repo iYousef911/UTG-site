@@ -1,8 +1,9 @@
 export const SITE = {
   name: "UTG – Up To Game Pro",
   short: "UTG",
-  tagline: "Never miss a launch or a sale.",
-  sub: "Pick games you care about, get dates and alerts in one list.",
+  tagline: "Every game you're waiting for. One place.",
+  sub: "Release dates, countdowns, price alerts and trailers for the games you care about — on iPhone, iPad and Apple Watch.",
+  minOS: "iOS 26",
   url: "https://utg.yadev.tech",
   email: "yad3v.dev@gmail.com",
   legalName: "Yad3V",
@@ -22,8 +23,7 @@ export const PRICES = [
 
 export const NAV = [
   { href: "/features", label: "Features" },
+  { href: "/upcoming", label: "Upcoming" },
   { href: "/pricing", label: "Pricing" },
   { href: "/support", label: "Support" },
-  { href: "/privacy", label: "Privacy" },
-  { href: "/terms", label: "Terms" },
 ] as const;

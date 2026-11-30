@@ -14,76 +14,22 @@ export type UniversalRoute = {
 };
 
 export const UNIVERSAL_ROUTES: UniversalRoute[] = [
-  {
-    https: "/game/{id}",
-    gamedb: "gamedb://game/{id}",
-    aasa: "/game/*",
-    label: "Game",
-    blurb: "Open an IGDB title in UTG. {id} is the numeric IGDB game id.",
-  },
-  {
-    https: "/discover",
-    gamedb: "gamedb://discover",
-    aasa: "/discover",
-    label: "Discover",
-    blurb: "Browse the IGDB catalog.",
-  },
-  {
-    https: "/favorites",
-    gamedb: "gamedb://favorites",
-    aasa: "/favorites",
-    label: "Favorites",
-    blurb: "Open the favorites list.",
-  },
-  {
-    https: "/collections",
-    gamedb: "gamedb://collections",
-    aasa: "/collections",
-    label: "Collections",
-    blurb: "Open collections (iCloud on device).",
-  },
-  {
-    https: "/news",
-    gamedb: "gamedb://news",
-    aasa: "/news",
-    label: "News",
-    blurb: "News list.",
-  },
-  {
-    https: "/news/{id}",
-    gamedb: "gamedb://news/{id}",
-    aasa: "/news/*",
-    label: "News item",
-    blurb: "A single news item. {id} is the item id in the app.",
-  },
-  {
-    https: "/events",
-    gamedb: "gamedb://events",
-    aasa: "/events",
-    label: "Events",
-    blurb: "Events list.",
-  },
-  {
-    https: "/premium",
-    gamedb: "gamedb://premium",
-    aasa: "/premium",
-    label: "UTG Pro+",
-    blurb: "In-app Pro+ screen. Billing is still Apple IAP, not this site.",
-  },
-  {
-    https: "/deals",
-    gamedb: "gamedb://deals",
-    aasa: "/deals",
-    label: "Deals",
-    blurb: "Deals list.",
-  },
-  {
-    https: "/deals/{id}",
-    gamedb: "gamedb://deals/{id}",
-    aasa: "/deals/*",
-    label: "Deal",
-    blurb: "A single deal. {id} is the deal id in the app.",
-  },
+  { https: "/game/{id}", gamedb: "gamedb://game/{id}", aasa: "/game/*", label: "Game", blurb: "A game page. {id} is the numeric IGDB game id." },
+  { https: "/discover", gamedb: "gamedb://discover", aasa: "/discover", label: "Discover", blurb: "Browse the IGDB catalog by platform and genre." },
+  { https: "/search?q={query}", gamedb: "gamedb://search?q={query}", aasa: "/search", label: "Search", blurb: "Search the catalog. q is optional." },
+  { https: "/upcoming", gamedb: "gamedb://upcoming", aasa: "/upcoming", label: "Upcoming", blurb: "Release calendar for the coming weeks." },
+  { https: "/play-next", gamedb: "gamedb://play-next", aasa: "/play-next", label: "Play Next", blurb: "Personal picks built from your library." },
+  { https: "/favorites", gamedb: "gamedb://favorites", aasa: "/favorites", label: "Watchlist", blurb: "Games you follow." },
+  { https: "/watchlist", gamedb: "gamedb://watchlist", aasa: "/watchlist", label: "Watchlist (alias)", blurb: "Same screen as /favorites." },
+  { https: "/collections", gamedb: "gamedb://collections", aasa: "/collections", label: "Collections", blurb: "Your iCloud collections." },
+  { https: "/deals", gamedb: "gamedb://deals", aasa: "/deals", label: "Hot Deals", blurb: "Live store discounts, ranked." },
+  { https: "/deals/{id}", gamedb: "gamedb://deals/{id}", aasa: "/deals/*", label: "Deal", blurb: "A single deal. {id} is the deal id in the app." },
+  { https: "/price-watch", gamedb: "gamedb://price-watch", aasa: "/price-watch", label: "Price Watch", blurb: "Games you track for a target price." },
+  { https: "/free-games", gamedb: "gamedb://free-games", aasa: "/free-games", label: "Free Games", blurb: "Current giveaways and free-to-keep offers." },
+  { https: "/news", gamedb: "gamedb://news", aasa: "/news", label: "News", blurb: "Gaming news feed." },
+  { https: "/news/{id}", gamedb: "gamedb://news/{id}", aasa: "/news/*", label: "News item", blurb: "A single news item. {id} is the item id in the app." },
+  { https: "/events", gamedb: "gamedb://events", aasa: "/events", label: "Events", blurb: "Showcases and gaming events." },
+  { https: "/premium", gamedb: "gamedb://premium", aasa: "/premium", label: "UTG Pro+", blurb: "In-app Pro+ screen. Billing is Apple In-App Purchase only." },
 ];
 
 const AASA_PATHS = [...new Set(UNIVERSAL_ROUTES.map((route) => route.aasa))];
@@ -115,7 +61,7 @@ export function llmsTxt(siteUrl: string): string {
 
   return `# UTG – Up To Game Pro
 
-> Marketing and legal site for the iOS 18+ App Store game companion.
+> Marketing and legal site for the iOS 26+ App Store game companion.
 > Operator: Yad3V, Saudi Arabia. Support: yad3v.dev@gmail.com
 > App Store: https://apps.apple.com/app/utg-up-to-game-pro/id1480143119
 

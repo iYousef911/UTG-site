@@ -1,5 +1,5 @@
 ---
-import { SITE } from "../config";
+import StoreBadge from "./StoreBadge.astro";
 
 interface Props {
   kind: "game" | "news" | "deal" | "screen";
@@ -7,118 +7,176 @@ interface Props {
   id?: string;
   title: string;
   lede: string;
+  /** Optional live rail under the hero. */
+  rail?: "soon" | "anticipated" | "top" | "search";
+  railTitle?: string;
+  railKicker?: string;
+  icon?: string;
+  points?: string[];
 }
 
-const { kind, screen = "", id = "", title, lede } = Astro.props;
+const { kind, screen = "", id = "", title, lede, rail, railTitle, railKicker, icon = "🎮", points = [] } = Astro.props;
 const gamedb =
-  kind === "game" && id
-    ? `gamedb://game/${id}`
-    : kind === "news" && id
-      ? `gamedb://news/${id}`
-      : kind === "deal" && id
-        ? `gamedb://deals/${id}`
-        : screen
-          ? `gamedb://${screen}`
-          : "gamedb://";
+  kind === "game" && id ? `gamedb://game/${id}`
+  : kind === "news" && id ? `gamedb://news/${id}`
+  : kind === "deal" && id ? `gamedb://deals/${id}`
+  : screen ? `gamedb://${screen}` : "gamedb://";
 ---
 
-<div class="wrap page-hero open-in" data-kind={kind} data-screen={screen} data-id={id}>
-  <img class="hero-icon" src="/assets/app-icon-128.webp" width="56" height="56" alt="UTG app icon" />
-  <p class="kicker">Open in UTG</p>
-  <h1 data-title>{title}</h1>
-  <p data-lede>{lede}</p>
-  {
-    kind !== "screen" && (
-      <dl class="dl-row">
-        <div>
-          <dt>{kind === "game" ? "IGDB id" : kind === "news" ? "News id" : "Deal id"}</dt>
-          <dd>
-            <code data-id-value>{id || "—"}</code>
-          </dd>
+{
+  kind === "game" ? (
+    <div class="open-in" data-kind="game" data-id={id}>
+      <section class="game-hero">
+        <div class="game-hero-bg" data-game-bg></div>
+        <div class="wrap">
+          <div class="game-cover skeleton" data-game-cover></div>
+          <div>
+            <p class="kicker">Open in UTG</p>
+            <h1 data-title>{title}</h1>
+            <div class="game-meta" data-game-meta></div>
+            <p class="game-summary" data-lede>{lede}</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" data-open href={gamedb} data-umami-event="open-in-app" data-umami-event-kind="game">Open in UTG</a>
+              <StoreBadge source="game-fallback" />
+            </div>
+            <p class="fine">Follow it in UTG to get a reminder on release day and an alert when the price drops.</p>
+          </div>
         </div>
-        <div>
-          <dt>App route</dt>
-          <dd>
-            <code data-gamedb>{gamedb}</code>
-          </dd>
+      </section>
+      <section class="wrap section" data-game-media hidden>
+        <div class="rail-head"><div><p class="kicker">Media</p><h2>Screenshots</h2></div></div>
+        <div class="game-shots" data-game-shots></div>
+        <div data-game-videos style="margin-top:2rem"></div>
+      </section>
+    </div>
+  ) : (
+    <div class="open-in" data-kind={kind} data-screen={screen} data-id={id}>
+      <section class="wrap page-hero">
+        <div class="feature-icon" aria-hidden="true">{icon}</div>
+        <p class="kicker">Open in UTG</p>
+        <h1 data-title>{title}</h1>
+        <p data-lede>{lede}</p>
+        {points.length > 0 && (
+          <ul class="check-list">
+            {points.map((p) => <li>{p}</li>)}
+          </ul>
+        )}
+        {kind === "screen" && screen === "search" && (
+          <form class="search-box" action="/search" role="search">
+            <input type="search" name="q" placeholder="Search 300,000+ games" aria-label="Game name" autocomplete="off" />
+            <button class="btn btn-primary" type="submit">Search</button>
+          </form>
+        )}
+        <div class="hero-actions">
+          <a class="btn btn-primary" data-open href={gamedb} data-umami-event="open-in-app" data-umami-event-kind={kind}>Open in UTG</a>
+          <StoreBadge source={`${kind}-fallback`} />
         </div>
-      </dl>
-    )
-  }
-  {
-    kind === "screen" && (
-      <p class="fine">
-        App route: <code data-gamedb>{gamedb}</code>
-      </p>
-    )
-  }
-  <div class="hero-actions">
-    <a class="btn btn-primary" data-open href={gamedb}>Open in UTG</a>
-    <a class="btn btn-ghost" href="/download">Get the app</a>
-  </div>
-  <p class="fine" style="margin-top:1rem">
-    If the app is installed, that button uses the <code>gamedb://</code> scheme. If nothing opens, use the App Store — we never scrape a game page here unless an IGDB key is configured on the build.
-  </p>
-  <a class="store-badge" href={SITE.appStore} style="margin-top:1rem;display:inline-block">
-    <img src="/img/app-store-badge.png" width="120" height="40" alt="Download on the App Store" />
-  </a>
-</div>
+        <p class="fine">Opens straight into the app when UTG is installed. Otherwise get it free on the App Store.</p>
+      </section>
+    </div>
+  )
+}
+
+{
+  rail && (
+    <section class="wrap section">
+      <div class="rail-head">
+        <div>
+          {railKicker && <p class="kicker">{railKicker}</p>}
+          <h2>{railTitle}</h2>
+        </div>
+        <span class="fine">Live from IGDB</span>
+      </div>
+      <div class="rail" data-rail={rail}></div>
+    </section>
+  )
+}
 
 <script>
-  const root = document.querySelector(".open-in");
-  if (root instanceof HTMLElement) {
+  import { gameById, hydrateRails, image, formatDate, escapeHTML } from "../scripts/igdb";
+
+  const root = document.querySelector<HTMLElement>(".open-in");
+  if (root) {
     const kind = root.dataset.kind ?? "";
     const parts = location.pathname.replace(/\/+$/, "").split("/").filter(Boolean);
     let id = root.dataset.id || "";
-    if ((kind === "game" || kind === "news" || kind === "deal") && !id) {
-      id = parts[1] ?? "";
-    }
+    if ((kind === "game" || kind === "news" || kind === "deal") && !id) id = parts[1] ?? "";
     const valid = /^\d+$/.test(id);
+    const q = new URLSearchParams(location.search).get("q");
     const scheme =
-      kind === "game"
-        ? valid
-          ? `gamedb://game/${id}`
-          : "gamedb://"
-        : kind === "news"
-          ? valid
-            ? `gamedb://news/${id}`
-            : parts.length === 1
-              ? "gamedb://news"
-              : "gamedb://"
-          : kind === "deal"
-            ? valid
-              ? `gamedb://deals/${id}`
-              : parts.length === 1
-                ? "gamedb://deals"
-                : "gamedb://"
-            : `gamedb://${root.dataset.screen || ""}`;
+      kind === "game" ? (valid ? `gamedb://game/${id}` : "gamedb://discover")
+      : kind === "news" ? (valid ? `gamedb://news/${id}` : "gamedb://news")
+      : kind === "deal" ? (valid ? `gamedb://deals/${id}` : "gamedb://deals")
+      : root.dataset.screen === "search" && q ? `gamedb://search?q=${encodeURIComponent(q)}`
+      : `gamedb://${root.dataset.screen || ""}`;
+    root.querySelectorAll<HTMLAnchorElement>("[data-open]").forEach((a) => (a.href = scheme));
 
-    const idEl = root.querySelector("[data-id-value]");
-    const gamedbEl = root.querySelector("[data-gamedb]");
-    const openEl = root.querySelector("[data-open]");
-    const titleEl = root.querySelector("[data-title]");
-    const ledeEl = root.querySelector("[data-lede]");
+    const searchInput = root.querySelector<HTMLInputElement>(".search-box input");
+    if (searchInput && q) searchInput.value = q;
 
-    if (kind === "game") {
-      if (valid) {
-        if (idEl) idEl.textContent = id;
-        if (titleEl) titleEl.textContent = `IGDB ${id}`;
-        if (ledeEl) {
-          ledeEl.textContent =
-            "This is a Universal Link fallback. UTG can open this IGDB id. Catalog names are not loaded on the website.";
-        }
-      } else if (titleEl && ledeEl) {
-        titleEl.textContent = "Game link";
-        ledeEl.textContent = "Add a numeric IGDB id, for example /game/1942.";
+    if (kind === "game") loadGame(root, id, valid);
+  }
+  hydrateRails();
+
+  async function loadGame(root: HTMLElement, id: string, valid: boolean) {
+    const title = root.querySelector("[data-title]")!;
+    const lede = root.querySelector("[data-lede]")!;
+    const cover = root.querySelector<HTMLElement>("[data-game-cover]")!;
+    if (!valid) {
+      title.textContent = "Game not found";
+      lede.textContent = "This link is missing a game id. Open UTG to search for it.";
+      cover.classList.remove("skeleton");
+      return;
+    }
+    try {
+      const game = await gameById(id);
+      cover.classList.remove("skeleton");
+      if (!game) {
+        title.textContent = "Game not found";
+        lede.textContent = "We couldn't find this game. It may have been merged or removed from IGDB.";
+        return;
       }
-    }
+      document.title = `${game.name} — UTG`;
+      title.textContent = game.name;
+      lede.textContent = game.summary || game.storyline || "No description yet.";
+      if (game.cover) cover.innerHTML = `<img src="${image(game.cover.image_id)}" alt="${escapeHTML(game.name)} cover" width="264" height="352">`;
+      const bg = game.artworks?.[0]?.image_id ?? game.screenshots?.[0]?.image_id;
+      if (bg) root.querySelector<HTMLElement>("[data-game-bg]")!.style.backgroundImage = `url(${image(bg, "1080p")})`;
 
-    const meta = root.querySelector(".dl-row");
-    if ((kind === "news" || kind === "deal") && !valid && meta instanceof HTMLElement) {
-      meta.hidden = true;
-    }
+      const released = !!game.first_release_date && game.first_release_date * 1000 <= Date.now();
+      const chips: string[] = [];
+      chips.push(`<span class="${released ? "" : "hot"}">${released ? "Released" : "Coming"} ${escapeHTML(formatDate(game.first_release_date))}</span>`);
+      if (game.total_rating && (game.total_rating_count ?? 0) > 2) chips.push(`<span>★ ${Math.round(game.total_rating)} / 100</span>`);
+      const dev = game.involved_companies?.find((c) => c.developer)?.company.name;
+      if (dev) chips.push(`<span>${escapeHTML(dev)}</span>`);
+      (game.genres ?? []).slice(0, 2).forEach((g) => chips.push(`<span>${escapeHTML(g.name)}</span>`));
+      (game.platforms ?? []).slice(0, 5).forEach((p) => chips.push(`<span>${escapeHTML(p.abbreviation || p.name)}</span>`));
+      root.querySelector("[data-game-meta]")!.innerHTML = chips.join("");
 
-    if (gamedbEl) gamedbEl.textContent = scheme;
-    if (openEl instanceof HTMLAnchorElement) openEl.href = scheme;
+      const shots = game.screenshots ?? [];
+      const videos = game.videos ?? [];
+      if (shots.length || videos.length) {
+        root.querySelector<HTMLElement>("[data-game-media]")!.hidden = false;
+        root.querySelector("[data-game-shots]")!.innerHTML = shots
+          .slice(0, 8)
+          .map((s) => `<a href="${image(s.image_id, "1080p")}" target="_blank" rel="noopener"><img src="${image(s.image_id, "screenshot_big")}" alt="" loading="lazy" width="889" height="500"></a>`)
+          .join("");
+        if (!shots.length) root.querySelector("[data-game-media] h2")!.textContent = "Videos";
+        root.querySelector("[data-game-videos]")!.innerHTML = videos.length
+          ? `<div class="video-grid">${videos
+              .slice(0, 4)
+              .map(
+                (v) => `<a class="video-tile" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.video_id)}" target="_blank" rel="noopener">
+                  <img src="https://i.ytimg.com/vi/${encodeURIComponent(v.video_id)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+                  <span class="video-play" aria-hidden="true">▶</span>
+                  <span class="video-name">${escapeHTML(v.name || "Trailer")}</span></a>`
+              )
+              .join("")}</div>`
+          : "";
+      }
+    } catch {
+      cover.classList.remove("skeleton");
+      lede.textContent = "Couldn't load game details right now. Open UTG to see everything about this game.";
+    }
   }
 </script>

@@ -1,172 +1,166 @@
 ---
 import Base from "../layouts/Base.astro";
 import StoreBadge from "../components/StoreBadge.astro";
-import Lottie from "../components/Lottie.astro";
-import Shot from "../components/Shot.astro";
 import WatchComplication from "../components/WatchComplication.astro";
-import NearbyMap from "../components/NearbyMap.astro";
 import AiThread from "../components/AiThread.astro";
 import BuyWaitLight from "../components/BuyWaitLight.astro";
+import UpcomingWidget from "../components/UpcomingWidget.astro";
 ---
 
 <Base
   title="Features"
-  description="UTG features: 3 free follows, Pro+ unlimited, price Buy or Wait, iCloud collections, limited AI, Epic/Game Pass/giveaways, widgets, Watch, weather and nearby play."
+  description="Everything in UTG: release countdowns and Live Activities, game pages with trailers, Hot Deals and price alerts, Clips, Steam library, AI picks, widgets and Apple Watch."
   path="/features"
   current="/features"
 >
-  <div class="wrap page-hero">
-    <img class="hero-icon" src="/assets/app-icon-128.webp" width="56" height="56" alt="UTG app icon" />
+  <section class="wrap page-hero">
     <p class="kicker">Features</p>
-    <h1>One list. Honest limits.</h1>
-    <p>Pick games you care about, get dates and alerts in one place. Free users follow three. Pro+ is there if the list grows — billed by Apple, not by a card form on this site.</p>
+    <h1>Everything you need to <span class="gradient-text">never miss a game</span></h1>
+    <p>One app for what's coming, what it costs, and what's worth playing next. Here's every part of it — and what's free versus Pro+.</p>
     <div class="hero-actions">
       <StoreBadge source="features" />
-      <a class="btn btn-ghost" href="#how-it-works">How it works</a>
-    </div>
-  </div>
-
-  <section class="wrap section" id="how-it-works">
-    <p class="kicker">Loop</p>
-    <h2>How it works</h2>
-    <div class="loop">
-      <article>
-        <Lottie src="/lottie/browse.lottie" />
-        <h3>Browse IGDB</h3>
-        <p>Discover games from IGDB. Open a title for the date and platforms — not another tab of screenshots you will not reopen.</p>
-      </article>
-      <article>
-        <Lottie src="/lottie/follow.lottie" />
-        <h3>Follow / favorite</h3>
-        <p>Follow or favorite what you intend to play. Free: <strong>3 follows</strong>. Pro+: unlimited. Collections sync with iCloud.</p>
-      </article>
-      <article>
-        <Lottie src="/lottie/notify.lottie" />
-        <h3>Get notified</h3>
-        <p>Release reminders for games you follow, if you allow notifications. Off in iOS Settings → Notifications → UTG.</p>
-      </article>
+      <a class="btn btn-ghost" href="/pricing">Compare free and Pro+</a>
     </div>
   </section>
 
   <section class="wrap section">
-    <p class="kicker">Features</p>
-    <h2>What ships — and what is gated</h2>
-    <p class="intro">If a tool is Pro+, it says so. We do not list vaporware here.</p>
+    <div class="stat-row">
+      <div><strong>300k+</strong><span>games from IGDB</span></div>
+      <div><strong>30+</strong><span>stores price-checked</span></div>
+      <div><strong>13</strong><span>languages</span></div>
+      <div><strong>3</strong><span>Apple platforms</span></div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <p class="kicker">Follow</p>
+    <h2>Know exactly when it's out</h2>
 
     <div class="feature-block">
-      <div>
-        <p class="limit">IGDB catalog</p>
-        <h3>Browse and search</h3>
-        <p>Discover games from IGDB. Filter by platform, open a title for the date — not another tab of screenshots you will not reopen.</p>
-      </div>
-      <figure class="shot">
-        <Shot src="/assets/search.png" alt="UTG search with Coming soon and Trending on IGDB" loading="lazy" />
-      </figure>
-    </div>
-
-    <div class="feature-block reverse">
       <div>
         <p class="limit">Free: 3 follows · Pro+: unlimited</p>
-        <h3>Upcoming releases</h3>
-        <p>Track upcoming dates for games you follow. The free watchlist is three titles on purpose — enough for a personal release plan, small enough that alerts stay useful. UTG Pro+ lifts the follow limit when you want a longer list.</p>
+        <h3>Home and watchlist</h3>
+        <p>Every game you follow, in release order, with countdowns. Platform chips at the top filter the whole screen to the consoles you own. Play Next suggests what's new for you.</p>
+        <ul class="check-list">
+          <li>Release calendar for the weeks ahead</li>
+          <li>Pro+: an alert the morning each followed game launches</li>
+        </ul>
       </div>
-      <figure class="shot">
-        <Shot src="/assets/hero-countdown.png" alt="Call of Duty: Modern Warfare 4 in UTG with release date 16 Oct 2026" loading="lazy" />
-      </figure>
+      <figure class="shot"><img src="/assets/app/home.jpg" alt="UTG Home with an upcoming game countdown and Play next" width="598" height="1300" loading="lazy" /></figure>
+    </div>
+
+    <div class="feature-block reverse">
+      <figure class="shot shot-ui"><UpcomingWidget /></figure>
+      <div>
+        <p class="limit">Lock Screen · Home Screen · Dynamic Island</p>
+        <h3>Widgets and Live Activities</h3>
+        <p>Home Screen widgets show your next releases. On launch day a Live Activity counts down on the Lock Screen and in the Dynamic Island, so you know the minute it unlocks.</p>
+      </div>
     </div>
 
     <div class="feature-block">
       <div>
-        <p class="limit">On-device + iCloud</p>
-        <h3>Favorites and collections</h3>
-        <p>Favorites and collections sync with iCloud on the Apple ID signed into the device. We do not sell your game list and we do not share it for advertising. See the <a href="/privacy">Privacy Policy</a>.</p>
+        <p class="limit">watchOS</p>
+        <h3>Apple Watch app and complications</h3>
+        <p>Your upcoming releases on your wrist, with complications that count down to the next one.</p>
       </div>
-      <figure class="shot">
-        <Shot src="/assets/favorites.png" alt="Favorites list in UTG with Counter-Strike 2 and Wardogs" loading="lazy" />
-      </figure>
+      <figure class="shot shot-wide shot-ui"><WatchComplication /></figure>
     </div>
+  </section>
+
+  <section class="wrap section">
+    <p class="kicker">Explore</p>
+    <h2>Find the next one</h2>
 
     <div class="feature-block reverse">
+      <figure class="shot"><img src="/assets/app/game.jpg" alt="A UTG game page with cover, Follow button, tabs and screenshots" width="598" height="1300" loading="lazy" /></figure>
       <div>
-        <p class="limit">Pro+ for full price tools</p>
-        <h3>Price tracking / Buy or Wait</h3>
-        <p>Compare a current listing with historical-low context so you can wait or buy with less guesswork. Full price tools are UTG Pro+. Verdicts are informational, not financial advice. UTG is not a storefront. <strong>We do not store payment cards</strong> — Apple In-App Purchase handles Pro+ billing.</p>
+        <p class="limit">Free</p>
+        <h3>Game pages</h3>
+        <p>Overview, Media, Reviews and Prices in one place: release dates by platform, trailers that play in the app, swipeable full-screen screenshots, player reviews and ratings, live Twitch streams and clips, and the soundtrack.</p>
       </div>
-      <figure class="shot shot-ui">
-        <BuyWaitLight />
-      </figure>
     </div>
 
     <div class="feature-block">
       <div>
-        <p class="limit">Included</p>
-        <h3>Free &amp; included catalogs</h3>
-        <p>Epic free promotions, Game Pass listings, and giveaways in one scan. Availability is set by those stores and by region. Confirm on the official store before you claim anything.</p>
+        <p class="limit">Free</p>
+        <h3>Search and Discover</h3>
+        <p>Search games, series and studios across the full IGDB catalog. Filter by platform and genre, browse what's trending and what's coming soon.</p>
       </div>
-      <figure class="shot">
-        <Shot src="/assets/catalog.png" width={390} height={720} alt="Games list with Out this month and Epic Free promotions" loading="lazy" />
-      </figure>
+      <figure class="shot"><img src="/assets/app/search.jpg" alt="UTG Search with filters and a featured upcoming game" width="598" height="1300" loading="lazy" /></figure>
     </div>
 
     <div class="feature-block reverse">
+      <figure class="shot"><img src="/assets/app/clips.jpg" alt="UTG Clips feed" width="598" height="1300" loading="lazy" /></figure>
+      <div>
+        <p class="limit">Free</p>
+        <h3>Clips</h3>
+        <p>A full-screen feed of trailers, gameplay and community highlights. Swipe through what's trending, follow a game without leaving the feed.</p>
+      </div>
+    </div>
+
+    <div class="feature-block">
       <div>
         <p class="limit">Limited free tries · then Pro+</p>
-        <h3>AI game advisor + chat</h3>
-        <p>Ask for a recommendation, a “what should I play,” or a second look at a title. Free users get limited tries; after that, UTG Pro+. Prompts go through our backend to OpenAI. Do not include passwords or personal data. The model can be wrong — check the catalog date before you rearrange your week.</p>
+        <h3>AI picks and chat</h3>
+        <p>Ask "what should I play next?" and get recommendations that fit your taste. The chat assistant runs on your iPhone with Apple Intelligence on supported devices. AI can be wrong — check the game page before you buy.</p>
       </div>
-      <figure class="shot shot-ui">
-        <AiThread />
-      </figure>
+      <figure class="shot shot-ui"><AiThread /></figure>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <p class="kicker">Save</p>
+    <h2>Pay less for the games you want</h2>
+
+    <div class="feature-block reverse">
+      <figure class="shot"><img src="/assets/app/deals.jpg" alt="UTG Price Tracker with Hot Deals" width="598" height="1300" loading="lazy" /></figure>
+      <div>
+        <p class="limit">Free · historical low with Pro+</p>
+        <h3>Hot Deals and price alerts</h3>
+        <p>Live discounts from 30+ official PC stores, ranked by how good the deal actually is. Track a game with a target price and UTG checks in the background and alerts you when it drops.</p>
+        <ul class="check-list">
+          <li>Every store's current price for a game, with Buy links</li>
+          <li>Price history chart and the all-time low</li>
+          <li>UTG doesn't sell games — Buy opens the store</li>
+        </ul>
+      </div>
     </div>
 
     <div class="feature-block">
       <div>
-        <p class="limit">Optional · When In Use</p>
-        <h3>Weather and nearby play</h3>
-        <p>When-in-use location only, if you allow it: city weather and nearby game stores on the map. Not used for ads. Not required for follows, catalog, or AI. Deny location and the rest of the app still works. The map does not show your home address.</p>
+        <p class="limit">Pro+</p>
+        <h3>Buy or Wait</h3>
+        <p>Compare today's price with the historical low before you buy. Informational only — not financial advice.</p>
       </div>
-      <div class="shot-stack">
-        <figure class="shot">
-          <Shot src="/assets/weather.png" width={390} height={512} alt="UTG weather for London showing current temperature and conditions" loading="lazy" />
-        </figure>
-        <figure class="shot shot-ui">
-          <NearbyMap />
-        </figure>
-      </div>
+      <figure class="shot shot-ui"><BuyWaitLight /></figure>
     </div>
+  </section>
 
-    <div class="feature-block reverse">
-      <div>
-        <p class="limit">Home Screen + Watch</p>
-        <h3>Widgets and complications</h3>
-        <p>Widgets and Apple Watch complications countdown the next followed release — an upcoming title, not an “OUT now” tile. They show data you already follow in the app.</p>
-      </div>
-      <figure class="shot shot-wide shot-ui">
-        <WatchComplication />
-      </figure>
-    </div>
-
-    <div class="grid grid-2">
-      <article class="card">
-        <p class="meta">Account</p>
-        <h3>Optional account</h3>
-        <p>Sign in with Apple, Google, or Firebase if you want. Skippable in onboarding. You can use the app without creating an account.</p>
-      </article>
-      <article class="card">
-        <p class="meta">Not a store</p>
-        <h3>Confirm before you buy or claim</h3>
-        <p>UTG does not sell games. Catalog dates, prices, and AI answers can be wrong. Check the official store before you rearrange your week.</p>
-      </article>
+  <section class="wrap section">
+    <p class="kicker">More</p>
+    <h2>The rest of the toolbox</h2>
+    <div class="grid grid-3" style="margin-top:1.6rem">
+      <article class="card"><div class="feature-icon" aria-hidden="true">🎮</div><h3>Steam library</h3><p>Connect your Steam account to import games and playtime, and get picks based on what you actually play.</p></article>
+      <article class="card"><div class="feature-icon" aria-hidden="true">🎁</div><h3>Free games</h3><p>Pro+: free-to-keep giveaways, Epic promotions and Game Pass in one list. Offers depend on the store and region.</p></article>
+      <article class="card"><div class="feature-icon" aria-hidden="true">📰</div><h3>News</h3><p>Headlines from major gaming outlets, filtered for the platforms you play on.</p></article>
+      <article class="card"><div class="feature-icon" aria-hidden="true">📺</div><h3>Events</h3><p>Showcases and Directs with start times in your time zone.</p></article>
+      <article class="card"><div class="feature-icon" aria-hidden="true">🗂️</div><h3>Collections</h3><p>Your own lists, synced with iCloud on the Apple ID on your devices. We don't sell or share your list.</p></article>
+      <article class="card"><div class="feature-icon" aria-hidden="true">⭐</div><h3>Reviews & profile</h3><p>Rate and review games, keep a gaming profile and see what friends are playing. Optional account (Apple or Google).</p></article>
+      <article class="card"><div class="feature-icon" aria-hidden="true">📍</div><h3>Nearby stores</h3><p>Optional: game stores near you on the map, with When In Use location only. Deny it and everything else still works.</p></article>
+      <article class="card"><div class="feature-icon" aria-hidden="true">🔗</div><h3>Share links</h3><p>Share any game as a link. Friends with UTG open it straight in the app; everyone else sees the game on this website.</p></article>
+      <article class="card"><div class="feature-icon" aria-hidden="true">♿</div><h3>Accessibility</h3><p>VoiceOver labels, Dynamic Type and Reduce Motion support across the app.</p></article>
     </div>
   </section>
 
   <section class="wrap section">
     <div class="cta-band">
       <div>
-        <h2>Pro+ is extra runway, not a lock on the door</h2>
-        <p>Stay free with three follows and limited AI. Upgrade when you want unlimited follows, full price tools, and more advisor/chat. Apple bills it. Cancel in iOS Subscriptions.</p>
+        <p class="kicker">UTG Pro+</p>
+        <h2>Extra runway, not a locked door</h2>
+        <p>Stay free with three follows. Upgrade for unlimited follows, launch-morning alerts, historical-low tools and unlimited AI picks. Apple bills it; cancel anytime in iOS Settings.</p>
       </div>
-      <a class="btn btn-primary" href="/pricing">See pricing</a>
+      <a class="btn btn-primary" href="/pricing">See plans</a>
     </div>
   </section>
 </Base>

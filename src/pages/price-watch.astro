@@ -1,0 +1,12 @@
+---
+import Base from "../layouts/Base.astro";
+import OpenInApp from "../components/OpenInApp.astro";
+---
+
+<Base title={"Price Watch"} description={"Track game prices and get alerts in UTG."} path="/price-watch" bannerFromLocation>
+  <OpenInApp kind="screen" screen="price-watch"
+    icon="🏷️"
+    title="Price Watch"
+    lede="Set a target price for any game. UTG checks the stores and alerts you when it drops."
+    points={["Prices from 30+ PC stores, compared side by side", "Alert when a game hits your price or its historical low", "Price history chart for every tracked game"]} />
+</Base>

@@ -1,20 +1,19 @@
 ---
 import Base from "../layouts/Base.astro";
 import StoreRow from "../components/StoreRow.astro";
-import Shot from "../components/Shot.astro";
 import { SITE } from "../config";
 ---
 
 <Base
   title="Download"
-  description="Download UTG – Up To Game Pro on the App Store. iOS 18 or later. App Store ID 1480143119."
+  description="Download UTG – Up To Game Pro on the App Store. iPhone, iPad and Apple Watch. iOS 26 or later."
   path="/download"
   current="/download"
 >
   <div class="wrap page-hero">
     <p class="kicker">Download</p>
     <h1>Get UTG on the App Store</h1>
-    <p>iPhone and iPad, iOS 18 or later. Look for UTG – Up To Game Pro, Apple ID {SITE.appId}.</p>
+    <p>Free on iPhone and iPad (iOS 26 or later), with an Apple Watch app. Search the App Store for “UTG – Up To Game Pro”.</p>
     <p><a href="/ar/download" lang="ar" hreflang="ar">العربية — صفحة التحميل</a></p>
   </div>
 
@@ -25,7 +24,7 @@ import { SITE } from "../config";
     </div>
     <p class="fine">This site does not host the IPA. Apple delivers the app. On iPhone, Safari may show the Smart App Banner. On a computer, scan the QR.</p>
     <figure class="shot" style="margin-top:1.5rem">
-      <Shot src="/assets/search.png" alt="UTG search and IGDB browse on iPhone" loading="lazy" />
+      <img src="/assets/app/home.jpg" alt="UTG Home on iPhone" width="598" height="1300" loading="lazy" />
     </figure>
   </section>
 
@@ -37,17 +36,16 @@ import { SITE } from "../config";
     <p>
       Universal Links for game pages live on this domain (for example <a href="/game/1942">/game/1942</a>). The association file is at
       <a href="/.well-known/apple-app-site-association"><code>/.well-known/apple-app-site-association</code></a>.
-      The current iOS project already includes <code>applinks:utg.yadev.tech</code> and handles
-      <code>NSUserActivityTypeBrowsingWeb</code>. That build still has to be the one on the App Store before “Open in UTG” works from Safari.
-      Details: <a href="/universal-links">Universal Links</a>.
+      Links shared from the app (games, deals, the release calendar) open straight in UTG when it's installed.
+      Tip: Safari won't hand off a link you typed on this same site — tap it from Messages, Notes or Mail instead.
     </p>
   </section>
 
   <section class="wrap section">
     <h2>Compatibility</h2>
     <div class="grid grid-2">
-      <article class="card"><h3>iPhone &amp; iPad</h3><p>iOS 18.0 / iPadOS 18.0 or later.</p></article>
-      <article class="card"><h3>Apple Watch</h3><p>watchOS 11 or later for the companion complications.</p></article>
+      <article class="card"><h3>iPhone &amp; iPad</h3><p>iOS 26 / iPadOS 26 or later.</p></article>
+      <article class="card"><h3>Apple Watch</h3><p>watchOS 26 or later for the Watch app and complications.</p></article>
       <article class="card"><h3>Network</h3><p>Catalog, prices, AI, news, and push alerts need an internet connection.</p></article>
       <article class="card"><h3>Not a store</h3><p>UTG does not sell games. Catalog and AI data can be wrong — confirm on the official store.</p></article>
     </div>

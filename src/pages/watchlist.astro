@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import OpenInApp from "../components/OpenInApp.astro";
+---
+
+<Base title={"Your watchlist"} description={"Open your UTG watchlist."} path="/watchlist" bannerFromLocation>
+  <OpenInApp kind="screen" screen="watchlist"
+    icon="❤️"
+    title="Your watchlist"
+    lede="The games you follow, sorted by release date, with reminders and price alerts."
+    rail="anticipated"
+    railKicker="Ideas"
+    railTitle="Most anticipated" />
+</Base>

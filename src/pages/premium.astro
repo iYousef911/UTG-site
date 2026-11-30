@@ -3,15 +3,9 @@ import Base from "../layouts/Base.astro";
 import OpenInApp from "../components/OpenInApp.astro";
 ---
 
-<Base
-  title="UTG Pro+"
-  description="Open the Pro+ screen in UTG. Billing is Apple In-App Purchase, not this website."
-  path="/premium"
->
-  <OpenInApp
-    kind="screen"
-    screen="premium"
+<Base title={"UTG Pro+"} description={"UTG Pro+ in the app. Apple In-App Purchase only."} path="/premium" bannerFromLocation>
+  <OpenInApp kind="screen" screen="premium"
+    icon="⭐"
     title="UTG Pro+"
-    lede="This opens the in-app Pro+ screen. We do not take card numbers on the website. Apple handles billing."
-  />
+    lede="Unlimited follows, full price tools and more. Billed by Apple as an In-App Purchase — never on this website." />
 </Base>

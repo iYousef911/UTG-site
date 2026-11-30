@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import OpenInApp from "../components/OpenInApp.astro";
+---
+
+<Base title={"Search games"} description={"Search 300,000+ games and open any of them in UTG."} path="/search" bannerFromLocation>
+  <OpenInApp kind="screen" screen="search"
+    icon="🔎"
+    title="Search games"
+    lede="Find any game, then follow it for release reminders and price alerts."
+    rail="search"
+    railKicker="Results"
+    railTitle="Matching games" />
+</Base>
