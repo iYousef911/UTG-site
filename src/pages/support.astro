@@ -64,7 +64,7 @@ const mailto = `mailto:${SITE.email}?subject=${encodeURIComponent("UTG support")
     const device = (document.getElementById("device") as HTMLInputElement | null)?.value.trim() ?? "";
     const message = (document.getElementById("message") as HTMLTextAreaElement | null)?.value.trim() ?? "";
     const body = [`Page: /support`, `iOS: ${ios || "(not given)"}`, `Device: ${device || "(not given)"}`, "", message].join("\n");
-    const url = `mailto:yad3v.dev@gmail.com?subject=${encodeURIComponent("UTG support")}&body=${encodeURIComponent(body)}`;
+    const url = `mailto:utg@yadev.tech?subject=${encodeURIComponent("UTG support")}&body=${encodeURIComponent(body)}`;
     window.location.href = url;
   });
 </script>

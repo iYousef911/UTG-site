@@ -62,7 +62,7 @@ export function llmsTxt(siteUrl: string): string {
   return `# UTG – Up To Game Pro
 
 > Marketing and legal site for the iOS 26+ App Store game companion.
-> Operator: Yad3V, Saudi Arabia. Support: yad3v.dev@gmail.com
+> Operator: Yad3V, Saudi Arabia. Support: utg@yadev.tech
 > App Store: https://apps.apple.com/app/utg-up-to-game-pro/id1480143119
 
 UTG does not sell games. Catalog and AI output can be wrong.

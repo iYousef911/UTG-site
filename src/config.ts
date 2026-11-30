@@ -5,7 +5,7 @@ export const SITE = {
   sub: "Release dates, countdowns, price alerts and trailers for the games you care about — on iPhone, iPad and Apple Watch.",
   minOS: "iOS 26",
   url: "https://utg.yadev.tech",
-  email: "yad3v.dev@gmail.com",
+  email: "utg@yadev.tech",
   legalName: "Yad3V",
   country: "Saudi Arabia",
   appStore: "https://apps.apple.com/app/utg-up-to-game-pro/id1480143119",

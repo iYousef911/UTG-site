@@ -1,5 +1,5 @@
 UTG – Up To Game Pro
-Press kit  ·  Yad3V, Saudi Arabia  ·  yad3v.dev@gmail.com
+Press kit  ·  Yad3V, Saudi Arabia  ·  utg@yadev.tech
 
 Do not invent awards, rankings, or download counts.
 
