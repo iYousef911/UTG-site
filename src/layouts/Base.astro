@@ -16,6 +16,8 @@ interface Props {
   lang?: string;
   dir?: "ltr" | "rtl";
   skipLabel?: string;
+  /** Keep thin app-handoff pages out of Google's index (links still followed). */
+  noindex?: boolean;
 }
 
 const {
@@ -29,6 +31,7 @@ const {
   lang = "en",
   dir = "ltr",
   skipLabel = "Skip to content",
+  noindex = bannerFromLocation,
 } = Astro.props;
 const canonical = path === "/" ? `${SITE.url}/` : `${SITE.url}${path}`;
 const pageTitle = title === SITE.name ? title : `${title} — UTG`;
@@ -47,12 +50,12 @@ const altLang = isAr ? "en" : "ar";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     {
       bannerFromLocation ? (
         <script is:inline>
           (function () {
             var url = location.origin + location.pathname.replace(/\/+$/, "");
-            document.write('<link rel="canonical" href="' + url + '">');
             document.write(
               '<meta name="apple-itunes-app" content="app-id=1480143119, app-argument=' + url + '">'
             );

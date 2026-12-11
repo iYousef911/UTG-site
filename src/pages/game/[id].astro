@@ -9,6 +9,6 @@ export function getStaticPaths() {
 const igdbId = Astro.params.id ?? "1942";
 ---
 
-<Base title="Game" description="Release date, platforms, screenshots and trailers. Follow it in UTG for reminders and price alerts." path={`/game/${igdbId}`}>
+<Base noindex title="Game" description="Release date, platforms, screenshots and trailers. Follow it in UTG for reminders and price alerts." path={`/game/${igdbId}`}>
   <OpenInApp kind="game" id={igdbId} title="Loading game…" lede="" rail="soon" railKicker="Also coming" railTitle="Launching soon" />
 </Base>

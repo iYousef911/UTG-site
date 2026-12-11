@@ -97,6 +97,15 @@ function aasaIntegration() {
   };
 }
 
+// Thin app-handoff pages (content loads in the app or via JS) stay out of the
+// sitemap and are marked noindex in Base.astro.
+const NOT_IN_SITEMAP = new Set([
+  "/game", "/game/1942", "/favorites", "/watchlist", "/search",
+  "/upcoming", "/discover", "/collections", "/deals", "/free-games",
+  "/news", "/events", "/play-next", "/price-watch", "/premium",
+  "/status", "/404", "/steam-callback",
+]);
+
 // Deploy: push main to GitHub. Hostinger VPS (Coolify) builds the Dockerfile
 // and serves dist/ with Caddy. AASA is JSON with no redirect.
 export default defineConfig({
@@ -106,7 +115,8 @@ export default defineConfig({
   integrations: [
     aasaIntegration(),
     sitemap({
-      filter: (page) => !page.includes("/404") && !page.includes("/steam-callback"),
+      filter: (page) =>
+        !NOT_IN_SITEMAP.has(new URL(page).pathname.replace(/\/$/, "") || "/"),
     }),
   ],
 });
