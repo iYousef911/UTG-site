@@ -12,6 +12,23 @@
 	header X-Frame-Options SAMEORIGIN
 	header Permissions-Policy "camera=(), microphone=(), geolocation=()"
 
+	# Send duplicate addresses to the one canonical URL (redir runs before
+	# rewrite/try_files/handle and matches the original request path).
+	@www host www.utg.yadev.tech
+	redir @www https://utg.yadev.tech{uri} permanent
+
+	redir /sitemap.xml /sitemap-index.xml permanent
+	redir /index.html / permanent
+
+	@html {
+		path_regexp html ^(/.+)\.html$
+		not path /googlee46f8008107dee89.html /404.html
+	}
+	redir @html {re.html.1} permanent
+
+	@slash path_regexp slash ^(/.+)/$
+	redir @slash {re.slash.1} permanent
+
 	handle /api/status.json {
 		reverse_proxy 127.0.0.1:3001
 	}
