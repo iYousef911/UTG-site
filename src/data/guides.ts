@@ -1,0 +1,318 @@
+export interface GuideItem {
+  name: string;
+  meta: string;
+  noteEn: string;
+  noteAr: string;
+}
+
+export interface Guide {
+  slug: string;
+  titleEn: string;
+  titleAr: string;
+  description: string;
+  kicker: string;
+  introEn: string[];
+  introAr: string[];
+  items: GuideItem[];
+  related: string[];
+  affiliate?: boolean;
+}
+
+export const GUIDES_UPDATED = "December 13, 2026";
+
+export const guides: Guide[] = [
+  {
+    slug: "game-releases-january-2027",
+    titleEn: "January 2027 Game Releases",
+    titleAr: "إصدارات ألعاب يناير 2027",
+    description:
+      "January 2027 game release calendar: Stranger Than Heaven, Metroid Ravenous, Witchbrook, Until Dawn 2 and Tropico 7, with dates to track in UTG.",
+    kicker: "Release calendar",
+    introEn: [
+      "January 2027 is stacked: five notable launches land in a single month, and four of them share the same day. If you only wishlist a few games this winter, this is the short list to start with — a crime drama from the Like a Dragon studio, a new 2D Metroid, a cozy witch-life sim, a horror sequel and a city-builder with a tropical twist.",
+      "Save the dates below, then follow the games in UTG so a countdown and launch-day alert do the remembering for you. Release dates can move, so treat this calendar as a plan, not a promise, and check the publisher or store page as each launch gets close.",
+    ],
+    introAr: [
+      "يناير 2027 شهر مزدحم: خمس إصدارات مهمة في شهر واحد، وأربع منها في نفس اليوم. القائمة تجمع دراما جريمة، ومغامرة Metroid جديدة، ولعبة ساحرة هادئة، وجزء رعب جديد، ولعبة بناء مدن.",
+      "احفظ التواريخ وتابع الألعاب في تطبيق UTG ليصلك تنبيه يوم الإصدار. التواريخ قابلة للتغيير، فتحقق من صفحة الناشر أو المتجر قبل الإطلاق.",
+    ],
+    items: [
+      { name: "Stranger Than Heaven", meta: "Jan 15, 2027", noteEn: "RGG Studio's period crime drama kicks off the month — one for Like a Dragon fans.", noteAr: "دراما جريمة تاريخية من استوديو Like a Dragon تفتتح الشهر." },
+      { name: "Metroid Ravenous", meta: "Jan 28, 2027 · Switch 2", noteEn: "A new 2D Metroid adventure and the month's biggest Nintendo release.", noteAr: "مغامرة Metroid ثنائية الأبعاد جديدة وأبرز إصدار نينتندو في الشهر." },
+      { name: "Witchbrook", meta: "Jan 28, 2027", noteEn: "A cozy witch-school life sim for players who want a slower January.", noteAr: "لعبة حياة هادئة في مدرسة ساحرات لمن يفضل إيقاعًا أبطأ." },
+      { name: "Until Dawn 2", meta: "Jan 28, 2027", noteEn: "The choice-driven horror series returns — expect branching scares and hard decisions.", noteAr: "عودة سلسلة الرعب القائمة على القرارات، مع نهايات متفرعة." },
+      { name: "Tropico 7", meta: "Jan 28, 2027", noteEn: "El Presidente is back: build, rule and occasionally misrule your island nation.", noteAr: "عودة لعبة بناء وإدارة الجزر الشهيرة بجزء جديد." },
+    ],
+    related: ["biggest-games-2027", "upcoming-horror-games-2027", "cozy-games"],
+  },
+  {
+    slug: "biggest-games-2027",
+    titleEn: "Biggest Upcoming Games of 2027",
+    titleAr: "أكبر ألعاب 2027 المنتظرة",
+    description:
+      "The biggest upcoming games of 2027 with release dates: Persona 4 Revival, Fable, Final Fantasy VII Revelation, God of War Laufey and Resident Evil Veronica.",
+    kicker: "Most anticipated",
+    introEn: [
+      "2027 is shaping up to be a landmark year: a beloved JRPG remake, the return of Fable, the finale of the Final Fantasy VII remake trilogy, a new God of War chapter and a Resident Evil remake all land in the same twelve months. This is the shortlist most players will build their year around.",
+      "Wishlist the ones that fit your platforms now, because several of these will dominate release weeks and pre-order bonuses tend to disappear early. Follow them in UTG for countdowns and price alerts, and remember that big-game dates are the ones most likely to shift — verify before you book time off.",
+    ],
+    introAr: [
+      "2027 سنة استثنائية للألعاب: ريميك JRPG محبوب، وعودة Fable، وخاتمة ثلاثية Final Fantasy VII، وفصل جديد من God of War، وريميك Resident Evil — كلها في سنة واحدة.",
+      "ضيف ما يناسب منصاتك لقائمة الأمنيات وتابعه في UTG للعد التنازلي وتنبيهات الأسعار، وتذكر أن تواريخ الألعاب الكبيرة هي الأكثر عرضة للتأجيل.",
+    ],
+    items: [
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027", noteEn: "Atlus remakes its beloved small-town mystery RPG for a new generation.", noteAr: "ريميك للعبة تقمّص أدوار وغموض محبوبة من Atlus." },
+      { name: "Fable", meta: "Feb 23, 2027", noteEn: "Playground's fantasy reboot brings Albion back with modern open-world RPG scale.", noteAr: "عودة عالم Albion في إعادة إطلاق طموحة للسلسلة." },
+      { name: "Final Fantasy VII Revelation", meta: "Apr 8, 2027", noteEn: "The final part of the FFVII remake trilogy — the story's long-awaited conclusion.", noteAr: "الجزء الأخير من ثلاثية ريميك Final Fantasy VII." },
+      { name: "God of War Laufey", meta: "May 20, 2027 · PS5", noteEn: "A new God of War chapter putting Faye at the center of the saga.", noteAr: "فصل جديد من God of War يضع Faye في قلب القصة." },
+      { name: "Resident Evil Veronica", meta: "2027", noteEn: "Capcom's remake of the Code: Veronica chapter, dated only to the year so far.", noteAr: "ريميك Capcom لفصل Code: Veronica، بلا يوم محدد بعد." },
+    ],
+    related: ["upcoming-rpg-games-2027", "upcoming-ps5-games-2027", "game-releases-january-2027"],
+  },
+  {
+    slug: "upcoming-ps5-games-2027",
+    titleEn: "Upcoming PS5 Games 2027",
+    titleAr: "ألعاب PS5 قادمة 2027",
+    description:
+      "Upcoming PS5 games in 2027 with release dates: Metro 2039, Tomb Raider: Legacy of Atlantis, Persona 4 Revival, Fable and God of War Laufey.",
+    kicker: "PlayStation 5",
+    introEn: [
+      "PlayStation 5 owners get a strong first half of 2027: a post-apocalyptic shooter, Lara Croft's return, a flagship JRPG remake and Fable all arrive before spring, with a new God of War chapter closing the run in May. Few consoles have a better five-game stretch on the calendar.",
+      "Use this list to plan your wishlist and your budget — five full-price launches in four months adds up. Track each game in UTG for launch alerts and price-drop notifications, and double-check dates on the PlayStation Store as release weeks approach.",
+    ],
+    introAr: [
+      "النصف الأول من 2027 قوي لملّاك بلايستيشن 5: لعبة تصويب بعد نهاية العالم، وعودة Lara Croft، وريميك JRPG كبير، وFable، ثم فصل God of War جديد في مايو.",
+      "استخدم القائمة لتخطيط قائمة أمنياتك وميزانيتك، وتابع كل لعبة في UTG لتنبيهات الإصدار وانخفاض الأسعار.",
+    ],
+    items: [
+      { name: "Metro 2039", meta: "Feb 4, 2027", noteEn: "The Metro series returns to its tunnels with a new chapter of survival horror FPS.", noteAr: "عودة سلسلة Metro بفصل جديد من التصويب والرعب والبقاء." },
+      { name: "Tomb Raider: Legacy of Atlantis", meta: "Feb 12, 2027", noteEn: "Lara Croft reimagines the original Atlantis adventure for modern hardware.", noteAr: "إعادة تصور لمغامرة أتلانتس الأصلية مع Lara Croft." },
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027", noteEn: "A full remake of the Inaba mystery, ideal for both fans and first-timers.", noteAr: "ريميك كامل لغموض Inaba، مناسب للمعجبين والجدد." },
+      { name: "Fable", meta: "Feb 23, 2027", noteEn: "Albion's reboot also lands on PS5 — a rare day-one treat for PlayStation players.", noteAr: "إعادة إطلاق Fable تصل بلايستيشن 5 أيضًا من أول يوم." },
+      { name: "God of War Laufey", meta: "May 20, 2027", noteEn: "The PS5 headliner of the season, centered on Faye's story.", noteAr: "أبرز إصدار PS5 في الموسم، يتمحور حول قصة Faye." },
+    ],
+    related: ["biggest-games-2027", "upcoming-xbox-games-2027", "upcoming-rpg-games-2027"],
+  },
+  {
+    slug: "upcoming-xbox-games-2027",
+    titleEn: "Upcoming Xbox & Game Pass Games 2027",
+    titleAr: "ألعاب Xbox وGame Pass قادمة 2027",
+    description:
+      "Upcoming Xbox Series X|S games in 2027, including reported Game Pass day-one titles Stranger Than Heaven, Persona 4 Revival and Fable.",
+    kicker: "Xbox Series X|S",
+    introEn: [
+      "Xbox players have one of the best-value calendars of 2027: three of the year's biggest releases are reported to join Game Pass on day one, which turns a subscription into a launch-day library. Add Metro 2039 and the FFVII finale and the first half of the year is covered.",
+      "Game Pass line-ups can change by region and tier, so confirm availability in the Xbox app before launch week. Follow these games in UTG to get release alerts either way, and to catch price drops if you would rather own them.",
+    ],
+    introAr: [
+      "تقويم إكس بوكس في 2027 من الأفضل قيمة: ثلاث من أكبر إصدارات السنة متوقع وصولها إلى Game Pass من أول يوم، إضافة إلى Metro 2039 وخاتمة FFVII.",
+      "مكتبة Game Pass قد تختلف حسب المنطقة والباقة، فتحقق من تطبيق Xbox قبل أسبوع الإصدار، وتابع الألعاب في UTG للتنبيهات.",
+    ],
+    items: [
+      { name: "Stranger Than Heaven", meta: "Jan 15, 2027 · GP", noteEn: "Reported Game Pass day one: RGG Studio's period crime drama.", noteAr: "متوقع على Game Pass من أول يوم: دراما جريمة تاريخية." },
+      { name: "Metro 2039", meta: "Feb 4, 2027", noteEn: "Survival-horror FPS in the Metro tunnels, wishlist it for a price alert.", noteAr: "تصويب ورعب وبقاء في أنفاق Metro." },
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027 · GP", noteEn: "Reported Game Pass day one: the Inaba mystery, fully remade.", noteAr: "متوقع على Game Pass من أول يوم: ريميك غموض Inaba." },
+      { name: "Fable", meta: "Feb 23, 2027 · GP", noteEn: "Reported Game Pass day one: Playground's Albion reboot.", noteAr: "متوقع على Game Pass من أول يوم: عودة عالم Albion." },
+      { name: "Final Fantasy VII Revelation", meta: "Apr 8, 2027", noteEn: "The remake trilogy's finale arrives on Xbox the same day as other platforms.", noteAr: "خاتمة ثلاثية الريميك تصل إكس بوكس في نفس يوم باقي المنصات." },
+    ],
+    related: ["upcoming-ps5-games-2027", "biggest-games-2027", "steam-wishlist-2027"],
+  },
+  {
+    slug: "upcoming-switch-2-games-2027",
+    titleEn: "Upcoming Nintendo Switch 2 Games 2027",
+    titleAr: "ألعاب Nintendo Switch 2 قادمة 2027",
+    description:
+      "Upcoming Nintendo Switch 2 games in 2027: Metroid Ravenous, Tomb Raider: Legacy of Atlantis, The Duskbloods, FFVII Revelation and Pokémon Winds and Waves.",
+    kicker: "Nintendo Switch 2",
+    introEn: [
+      "Switch 2's 2027 line-up mixes Nintendo's own heavy hitters with major third-party launches arriving day and date. A new Metroid and a new Pokémon generation bookend the year, while Tomb Raider and Final Fantasy VII show how seriously publishers now take the hardware.",
+      "If you travel with your Switch, this is a wishlist worth building early — storage fills fast with modern game sizes. Follow each title in UTG for launch alerts, and confirm cartridge versus download details on the eShop before release.",
+    ],
+    introAr: [
+      "تشكيلة سويتش 2 في 2027 تجمع حصريات نينتندو مع إصدارات طرف ثالث كبيرة في نفس يوم باقي المنصات، من Metroid جديدة إلى جيل بوكيمون جديد.",
+      "ابنِ قائمة أمنياتك مبكرًا خاصة مع أحجام الألعاب الحديثة، وتابع كل عنوان في UTG لتنبيه يوم الإصدار.",
+    ],
+    items: [
+      { name: "Metroid Ravenous", meta: "Jan 28, 2027", noteEn: "A new 2D Metroid and an early system-seller for Switch 2.", noteAr: "Metroid ثنائية الأبعاد جديدة من أبرز إصدارات الجهاز المبكرة." },
+      { name: "Tomb Raider: Legacy of Atlantis", meta: "Feb 12, 2027", noteEn: "Lara's Atlantis remake, portable from day one.", noteAr: "ريميك مغامرة أتلانتس قابل للعب محمولًا من أول يوم." },
+      { name: "The Duskbloods", meta: "Mar 18, 2027", noteEn: "FromSoftware's Switch 2 exclusive — the soulslike crowd's reason to own the console.", noteAr: "حصرية FromSoftware على سويتش 2 لعشاق السولز لايك." },
+      { name: "Final Fantasy VII Revelation", meta: "Apr 8, 2027", noteEn: "The trilogy finale on the go, same day as every other platform.", noteAr: "خاتمة الثلاثية محمولة، في نفس يوم باقي المنصات." },
+      { name: "Pokémon Winds and Waves", meta: "2027", noteEn: "Generation 10 of Pokémon, dated only to the year so far.", noteAr: "الجيل العاشر من بوكيمون، بلا يوم محدد بعد." },
+    ],
+    related: ["cozy-games", "biggest-games-2027", "games-like-elden-ring"],
+  },
+  {
+    slug: "steam-wishlist-2027",
+    titleEn: "Steam Games to Wishlist in 2027",
+    titleAr: "ألعاب Steam تستحق قائمة الأمنيات 2027",
+    description:
+      "PC and Steam games to wishlist in 2027: Witchbrook, Tropico 7, Metro 2039, Fable and Final Fantasy VII Revelation, with release months.",
+    kicker: "PC / Steam",
+    introEn: [
+      "Your Steam wishlist is a price-alert machine: every game you add there can notify you at launch and again at its first discount. These five 2027 releases cover cozy sim, city-building, survival horror, open-world RPG and a JRPG finale — a wishlist with range.",
+      "Add them now while you are thinking about it, then follow the same list in UTG to get countdowns on your phone and price tracking across stores. Check each Steam page for system requirements before launch, especially for the bigger RPGs.",
+    ],
+    introAr: [
+      "قائمة أمنيات ستيم آلة تنبيهات أسعار: كل لعبة تضيفها تنبهك عند الإصدار وعند أول تخفيض. هذه الخمس تغطي المحاكاة الهادئة وبناء المدن والرعب وتقمّص الأدوار.",
+      "ضيفها الآن وتابع نفس القائمة في UTG للعد التنازلي وتتبّع الأسعار، وتحقق من متطلبات التشغيل في صفحة كل لعبة قبل الإصدار.",
+    ],
+    items: [
+      { name: "Witchbrook", meta: "Jan 2027", noteEn: "Cozy witch-school life sim, perfect wishlist-and-wait material.", noteAr: "محاكاة حياة هادئة في مدرسة ساحرات." },
+      { name: "Tropico 7", meta: "Jan 2027", noteEn: "Island city-building with dictatorship-flavored humor.", noteAr: "بناء وإدارة جزر بروح السلسلة الساخرة." },
+      { name: "Metro 2039", meta: "Feb 2027", noteEn: "Atmospheric survival horror FPS; check your GPU against the requirements.", noteAr: "تصويب ورعب بأجواء قوية؛ تحقق من متطلبات جهازك." },
+      { name: "Fable", meta: "Feb 2027", noteEn: "Albion's open-world reboot, a headline PC RPG for the year.", noteAr: "إعادة إطلاق عالم Albion، من أبرز ألعاب تقمّص الأدوار على الكمبيوتر." },
+      { name: "Final Fantasy VII Revelation", meta: "Apr 2027", noteEn: "Close out the remake trilogy on PC, same day as consoles.", noteAr: "خاتمة ثلاثية الريميك على الكمبيوتر في نفس يوم الكونسول." },
+    ],
+    related: ["upcoming-xbox-games-2027", "upcoming-rpg-games-2027", "cozy-games"],
+  },
+  {
+    slug: "upcoming-rpg-games-2027",
+    titleEn: "Best Upcoming RPG Games 2027",
+    titleAr: "أفضل ألعاب RPG قادمة 2027",
+    description:
+      "Best upcoming RPG games of 2027: Persona 4 Revival, Fable, Exodus, Final Fantasy VII Revelation and Kingdom Hearts IV, with release dates.",
+    kicker: "RPG picks",
+    introEn: [
+      "RPG fans may need to clear their calendars — and their backlogs. 2027 stacks a Persona remake, the Fable reboot, a new sci-fi epic in Exodus, the FFVII trilogy finale and, late in the year, Kingdom Hearts IV. That is hundreds of hours of questing in one calendar year.",
+      "Pace yourself: wishlist all five, then use UTG countdowns to decide which launch week gets your time and which waits for a sale. Long RPGs discount predictably, so a price alert can save real money if you are patient.",
+    ],
+    introAr: [
+      "عشاق تقمّص الأدوار أمام سنة مزدحمة: ريميك Persona، وعودة Fable، وملحمة خيال علمي جديدة، وخاتمة FFVII، وKingdom Hearts IV آخر السنة — مئات الساعات من اللعب.",
+      "ضيف الخمس لقائمتك واستخدم عدّادات UTG لتقرر أي إصدار تلعبه فورًا وأيها ينتظر تخفيضًا.",
+    ],
+    items: [
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027", noteEn: "School life, dungeons and a murder mystery — the JRPG remake to beat.", noteAr: "حياة مدرسية وزنزانات وغموض قتل في ريميك منتظر." },
+      { name: "Fable", meta: "Feb 23, 2027", noteEn: "Choice-driven British fantasy with Playground's open-world craft.", noteAr: "فانتازيا بريطانية قائمة على القرارات في عالم مفتوح." },
+      { name: "Exodus", meta: "Apr 7, 2027", noteEn: "A new sci-fi RPG epic from veterans of the genre.", noteAr: "ملحمة تقمّص أدوار خيال علمي جديدة من مخضرمين في النوع." },
+      { name: "Final Fantasy VII Revelation", meta: "Apr 8, 2027", noteEn: "The remake saga concludes — expect the year's biggest RPG launch week.", noteAr: "خاتمة ملحمة الريميك وأضخم أسبوع إطلاق RPG في السنة." },
+      { name: "Kingdom Hearts IV", meta: "Late 2027", noteEn: "Sora's next chapter finally has a window, late in the year.", noteAr: "فصل Sora الجديد أخيرًا له نافذة إصدار آخر السنة." },
+    ],
+    related: ["biggest-games-2027", "games-like-elden-ring", "steam-wishlist-2027"],
+  },
+  {
+    slug: "games-like-elden-ring",
+    titleEn: "Games Like Elden Ring",
+    titleAr: "ألعاب تشبه Elden Ring",
+    description:
+      "Finished Elden Ring? Five soulslike games to play next: Lies of P, Black Myth: Wukong, Sekiro, Dark Souls III and Nioh 2.",
+    kicker: "Soulslike picks",
+    introEn: [
+      "Finishing Elden Ring leaves a specific itch: punishing bosses, build-crafting, and worlds that reward curiosity. These five soulslikes scratch it from different angles — a puppet's dark fairy tale, a Chinese myth action epic, a shinobi duel simulator, the classic that defined the formula, and a loot-driven samurai gauntlet.",
+      "All five are out now and discount regularly, so this is a backlog list you can start tonight. Add them to UTG to track prices across stores and get alerted when one drops to your target.",
+    ],
+    introAr: [
+      "بعد إنهاء Elden Ring تبقى رغبة محددة: زعماء صعبون، وبناء شخصيات، وعوالم تكافئ الفضول. هذه الخمس ألعاب سولز لايك تلبيها من زوايا مختلفة.",
+      "كلها متوفرة الآن وتُخفّض بانتظام، فضيفها إلى UTG لتتبّع أسعارها وتنبيهك عند وصولها لسعرك المستهدف.",
+    ],
+    items: [
+      { name: "Lies of P", meta: "Soulslike", noteEn: "A dark Pinocchio retelling with weapon-assembly builds and superb boss fights.", noteAr: "إعادة سرد مظلمة لقصة بينوكيو مع قتالات زعماء ممتازة." },
+      { name: "Black Myth: Wukong", meta: "Action RPG", noteEn: "Chinese-myth action RPG with spectacular boss encounters.", noteAr: "أكشن وتقمّص أدوار من الأساطير الصينية بقتالات مبهرة." },
+      { name: "Sekiro: Shadows Die Twice", meta: "Hardcore", noteEn: "FromSoftware's parry-focused shinobi duel — the purest combat test here.", noteAr: "قتال شينوبي يعتمد على الصد، أصعب اختبار قتال في القائمة." },
+      { name: "Dark Souls III", meta: "Classic", noteEn: "The formula's defining entry, still the best on-ramp to the series.", noteAr: "الجزء الذي عرّف الصيغة وأفضل مدخل للسلسلة." },
+      { name: "Nioh 2", meta: "Fast combat", noteEn: "Samurai soulslike with deep stances, loot and co-op.", noteAr: "سولز لايك ساموراي بوضعيات قتال عميقة ولعب تعاوني." },
+    ],
+    related: ["upcoming-rpg-games-2027", "upcoming-horror-games-2027", "biggest-games-2027"],
+  },
+  {
+    slug: "upcoming-horror-games-2027",
+    titleEn: "Upcoming Horror Games 2027",
+    titleAr: "ألعاب رعب قادمة 2027",
+    description:
+      "Upcoming horror games in 2027: Until Dawn 2, Metro 2039, Grave Seasons, Resident Evil Veronica and ONTOS, with release dates to track.",
+    kicker: "Horror picks",
+    introEn: [
+      "Horror fans get variety in 2027: a choice-driven slasher sequel, post-apocalyptic tunnel dread, a farming sim with a murder mystery underneath, a Resident Evil remake and a strange new nightmare in ONTOS. Whatever flavor of fear you prefer, the calendar has it.",
+      "Two of these dates come from a single roundup source so far, so treat Grave Seasons and ONTOS as provisional until publishers confirm. Follow the list in UTG and we will keep the countdowns honest as dates firm up.",
+    ],
+    introAr: [
+      "رعب 2027 متنوع: جزء ثانٍ قائم على القرارات، ورعب أنفاق ما بعد الكارثة، ومحاكاة مزرعة تحتها لغز قتل، وريميك Resident Evil، وكابوس جديد غريب.",
+      "تاريخا Grave Seasons وONTOS من مصدر واحد حتى الآن، فاعتبرهما مؤقتين حتى تأكيد الناشرين، وتابع القائمة في UTG.",
+    ],
+    items: [
+      { name: "Until Dawn 2", meta: "Jan 28, 2027", noteEn: "Branching-choice horror returns; every decision can kill a character.", noteAr: "عودة رعب القرارات المتفرعة حيث كل اختيار قد يقتل شخصية." },
+      { name: "Metro 2039", meta: "Feb 4, 2027", noteEn: "Claustrophobic tunnels, scarce ammo and things in the dark.", noteAr: "أنفاق خانقة وذخيرة شحيحة وأشياء تتحرك في الظلام." },
+      { name: "Grave Seasons", meta: "Mar 9, 2027", noteEn: "Cozy farming by day, murder mystery by night — date to verify.", noteAr: "مزرعة هادئة نهارًا ولغز قتل ليلًا — التاريخ يحتاج تأكيدًا." },
+      { name: "Resident Evil Veronica", meta: "2027", noteEn: "Capcom remakes the Code: Veronica chapter for modern platforms.", noteAr: "ريميك Capcom لفصل Code: Veronica للمنصات الحديثة." },
+      { name: "ONTOS", meta: "2027", noteEn: "A surreal new horror project, dated only to the year — verify before launch.", noteAr: "مشروع رعب سريالي جديد بلا يوم محدد — تحقق قبل الإصدار." },
+    ],
+    related: ["game-releases-january-2027", "games-like-elden-ring", "biggest-games-2027"],
+  },
+  {
+    slug: "cozy-games",
+    titleEn: "Cozy Games to Play & Wishlist",
+    titleAr: "ألعاب هادئة ومريحة",
+    description:
+      "Cozy games to play now and wishlist for 2027: Witchbrook, Pokémon Winds and Waves, Stardew Valley, Animal Crossing and Disney Dreamlight Valley.",
+    kicker: "Cozy picks",
+    introEn: [
+      "Not every game needs a boss fight. This cozy list mixes two 2027 releases worth wishlisting — a witch-school life sim and a new Pokémon generation — with three evergreen comfort games you can start tonight and play for hundreds of hours.",
+      "Cozy games also make perfect sale targets, since their DLC and bundles discount often. Track them in UTG for price alerts, and follow Witchbrook and Pokémon for launch-day notifications when their dates lock in.",
+    ],
+    introAr: [
+      "ليست كل لعبة بحاجة لقتال زعيم. القائمة تجمع إصدارين قادمين في 2027 مع ثلاث ألعاب راحة خالدة تبدأها الليلة وتلعبها مئات الساعات.",
+      "الألعاب الهادئة أهداف تخفيض ممتازة، فتتبّع أسعارها في UTG وتابع الإصدارين القادمين لتنبيه يوم الإطلاق.",
+    ],
+    items: [
+      { name: "Witchbrook", meta: "Jan 28, 2027", noteEn: "Attend witch school, make friends and run your market stall.", noteAr: "ادرس في مدرسة ساحرات، كوّن صداقات وأدر متجرك." },
+      { name: "Pokémon Winds and Waves", meta: "2027", noteEn: "Generation 10 arrives with a new region to explore at your own pace.", noteAr: "الجيل العاشر بمنطقة جديدة تستكشفها على مهلك." },
+      { name: "Stardew Valley", meta: "Play now", noteEn: "The definitive farming life sim, still updated and endlessly replayable.", noteAr: "محاكاة المزرعة والحياة الأشهر، ما زالت تُحدّث وتُعاد." },
+      { name: "Animal Crossing: New Horizons", meta: "Play now", noteEn: "Build your island village one relaxed day at a time.", noteAr: "ابنِ قريتك على الجزيرة يومًا هادئًا بعد يوم." },
+      { name: "Disney Dreamlight Valley", meta: "Play now", noteEn: "A Disney life sim of quests, decorating and character friendships.", noteAr: "محاكاة حياة من ديزني: مهام وتزيين وصداقات مع الشخصيات." },
+    ],
+    related: ["upcoming-switch-2-games-2027", "steam-wishlist-2027", "small-gaming-room-setup"],
+  },
+  {
+    slug: "gaming-setup-essentials",
+    titleEn: "Gaming Setup Essentials Checklist",
+    titleAr: "أساسيات إعدادات القيمنق",
+    description:
+      "Gaming setup essentials checklist: pro controller, gaming headset, 120Hz monitor or TV, charging dock and cable management for any platform.",
+    kicker: "Setup checklist",
+    affiliate: true,
+    introEn: [
+      "A great setup is not about buying everything — it is about removing friction. A controller that never dies mid-session, audio you can actually locate footsteps with, a display that shows the frame rate your console is producing, and cables that disappear. Five upgrades, in priority order.",
+      "Work down the list one item at a time and buy during sale events rather than at full price. Set a target price, wait for the drop, and let alerts do the watching — the same habit that saves money on games works for gear.",
+    ],
+    introAr: [
+      "الإعدادات الرائعة ليست شراء كل شيء، بل إزالة الاحتكاك: يد لا تنطفئ وسط الجلسة، وصوت يحدد مواقع الخطوات، وشاشة تُظهر معدل الإطارات الحقيقي، وكيابل تختفي.",
+      "تقدّم في القائمة عنصرًا واحدًا كل مرة واشترِ وقت التخفيضات، وحدد سعرًا مستهدفًا وانتظر نزوله.",
+    ],
+    items: [
+      { name: "Pro controller", meta: "Must-have", noteEn: "Back buttons and better sticks are the single biggest feel upgrade.", noteAr: "أزرار خلفية وعصي تحكم أفضل هي أكبر ترقية في الإحساس." },
+      { name: "Gaming headset", meta: "Must-have", noteEn: "Clear positional audio beats raw bass for competitive play.", noteAr: "الصوت الاتجاهي الواضح أهم من قوة الباس في اللعب التنافسي." },
+      { name: "120Hz monitor / TV", meta: "Upgrade", noteEn: "Unlocks 120fps modes on PS5, Xbox and PC — check HDMI 2.1 support.", noteAr: "يفتح أوضاع 120 إطارًا؛ تحقق من دعم HDMI 2.1." },
+      { name: "Charging dock", meta: "Tidy", noteEn: "Controllers always charged, always in the same place.", noteAr: "يدات مشحونة دائمًا وفي مكانها دائمًا." },
+      { name: "Cable management", meta: "Tidy", noteEn: "A tray and velcro ties turn cable spaghetti into a clean desk.", noteAr: "صينية وأربطة تحوّل فوضى الكيابل إلى مكتب نظيف." },
+    ],
+    related: ["small-gaming-room-setup", "cozy-games", "steam-wishlist-2027"],
+  },
+  {
+    slug: "small-gaming-room-setup",
+    titleEn: "Small Gaming Room Setup Ideas",
+    titleAr: "إعدادات قيمنق لغرفة صغيرة",
+    description:
+      "Small gaming room setup ideas that save space: compact desk, wall-mounted shelves, LED light strip, vertical console stand and cable tray.",
+    kicker: "Small space ideas",
+    affiliate: true,
+    introEn: [
+      "A small room does not mean a compromised setup — it means every centimeter needs a job. Go vertical with shelves and console stands, keep the desk footprint honest, and use lighting to make the space feel bigger than it is. These five moves work in a bedroom corner or a studio nook.",
+      "Measure before you buy anything, especially desk depth for your monitor distance and shelf width for your console's ventilation. Then buy piece by piece during sales; a tidy setup built slowly beats a cluttered one bought in a weekend.",
+    ],
+    introAr: [
+      "الغرفة الصغيرة لا تعني إعدادات ناقصة، بل أن لكل سنتيمتر وظيفة. اتجه عموديًا بالرفوف وقواعد الأجهزة، واستخدم الإضاءة لتبدو المساحة أكبر.",
+      "قس قبل الشراء، خاصة عمق المكتب وتهوية الجهاز، ثم اشترِ قطعة قطعة وقت التخفيضات.",
+    ],
+    items: [
+      { name: "Compact desk", meta: "Space-saver", noteEn: "120cm is enough for monitor, console and keyboard if depth is right.", noteAr: "120 سم تكفي للشاشة والجهاز ولوحة المفاتيح بعمق مناسب." },
+      { name: "Wall-mounted shelves", meta: "Storage", noteEn: "Games, controllers and collectibles go up, freeing the desk.", noteAr: "الألعاب واليدات والمقتنيات تصعد للجدار وتحرر المكتب." },
+      { name: "LED light strip", meta: "Ambience", noteEn: "Bias lighting behind the screen reduces eye strain and looks great.", noteAr: "إضاءة خلف الشاشة تريح العين وتبدو رائعة." },
+      { name: "Vertical console stand", meta: "Space-saver", noteEn: "Standing your console halves its footprint — keep vents clear.", noteAr: "إيقاف الجهاز يقلل مساحته للنصف مع إبقاء التهوية مفتوحة." },
+      { name: "Cable tray", meta: "No clutter", noteEn: "Under-desk tray hides power strips and chargers completely.", noteAr: "صينية تحت المكتب تخفي المشتركات والشواحن تمامًا." },
+    ],
+    related: ["gaming-setup-essentials", "cozy-games", "upcoming-switch-2-games-2027"],
+  },
+];
+
+export function guideBySlug(slug: string): Guide | undefined {
+  return guides.find((g) => g.slug === slug);
+}

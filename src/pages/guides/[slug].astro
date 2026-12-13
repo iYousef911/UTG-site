@@ -1,0 +1,195 @@
+---
+import Base from "../../layouts/Base.astro";
+import StoreBadge from "../../components/StoreBadge.astro";
+import { guides, guideBySlug, GUIDES_UPDATED, type Guide } from "../../data/guides";
+import { SITE } from "../../config";
+
+export function getStaticPaths() {
+  return guides.map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+}
+
+interface Props {
+  guide: Guide;
+}
+
+const { guide } = Astro.props;
+const related = guide.related
+  .map((slug) => guideBySlug(slug))
+  .filter((g): g is Guide => Boolean(g));
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: guide.titleEn,
+  description: guide.description,
+  url: `${SITE.url}/guides/${guide.slug}`,
+  numberOfItems: guide.items.length,
+  itemListElement: guide.items.map((item, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: item.name,
+  })),
+};
+---
+
+<Base
+  title={guide.titleEn}
+  description={guide.description}
+  path={`/guides/${guide.slug}`}
+  jsonLd={jsonLd}
+>
+  <section class="wrap page-hero">
+    <p class="kicker">{guide.kicker} · Guide</p>
+    <h1>{guide.titleEn}</h1>
+    <p class="guide-title-ar" lang="ar" dir="rtl">{guide.titleAr}</p>
+    <p class="updated">Last updated: {GUIDES_UPDATED}</p>
+    <div class="hero-actions">
+      <StoreBadge source={`guide-${guide.slug}`} />
+      <a class="btn btn-ghost" href="/guides">All guides</a>
+    </div>
+  </section>
+
+  <section class="wrap section guide-body">
+    {guide.introEn.map((paragraph) => <p class="guide-intro">{paragraph}</p>)}
+
+    <ol class="guide-list">
+      {
+        guide.items.map((item, i) => (
+          <li class="card guide-item">
+            <span class="guide-rank" aria-hidden="true">{i + 1}</span>
+            <div>
+              <div class="guide-item-head">
+                <h2>{item.name}</h2>
+                <span class="guide-meta">{item.meta}</span>
+              </div>
+              <p>{item.noteEn}</p>
+              <p class="guide-note-ar" lang="ar" dir="rtl">{item.noteAr}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+
+    <div class="guide-ar" lang="ar" dir="rtl">
+      <h2>{guide.titleAr}</h2>
+      {guide.introAr.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+
+    <p class="fine guide-disclaimer">
+      Release dates and availability can change. Dates above reflect publisher and
+      store listings as of {GUIDES_UPDATED} — always verify on the publisher or store
+      page before launch or purchase.
+      {
+        guide.affiliate && (
+          <>
+            {" "}Affiliate disclosure: this guide may contain affiliate links in the
+            future; if you buy through them, UTG may earn a commission at no extra
+            cost to you. No affiliate links are live on this page yet.
+          </>
+        )
+      }
+    </p>
+
+    <div class="cta-band">
+      <div>
+        <p class="kicker">UTG Game Release</p>
+        <h2>Track every launch in the app</h2>
+        <p>
+          Follow these games in UTG for release countdowns, launch-day alerts and
+          price-drop notifications — free on iPhone, iPad and Apple Watch.
+        </p>
+      </div>
+      <StoreBadge source={`guide-${guide.slug}-cta`} />
+    </div>
+
+    {
+      related.length > 0 && (
+        <>
+          <p class="kicker guide-related-kicker">Keep exploring</p>
+          <h2>Related guides</h2>
+          <div class="grid grid-3 guide-related">
+            {related.map((rel) => (
+              <article class="card">
+                <p class="limit">{rel.kicker}</p>
+                <h3><a href={`/guides/${rel.slug}`}>{rel.titleEn}</a></h3>
+                <p lang="ar" dir="rtl">{rel.titleAr}</p>
+              </article>
+            ))}
+          </div>
+        </>
+      )
+    }
+  </section>
+</Base>
+
+<style>
+  .guide-title-ar {
+    font-size: 1.35rem;
+    color: var(--violet-soft);
+    margin: 0.4rem 0 0.8rem;
+    text-align: left;
+  }
+  .guide-body { padding-top: 0; }
+  .guide-intro {
+    color: var(--text-2);
+    font-size: 1.12rem;
+    line-height: 1.65;
+    max-width: 46rem;
+  }
+  .guide-list {
+    list-style: none;
+    padding: 0;
+    margin: 2.2rem 0;
+    display: grid;
+    gap: 1rem;
+    max-width: 56rem;
+  }
+  .guide-item {
+    display: grid;
+    grid-template-columns: 2.6rem 1fr;
+    gap: 1rem;
+    align-items: start;
+  }
+  .guide-rank {
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: var(--mono);
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--play);
+  }
+  .guide-item-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem 1rem;
+  }
+  .guide-item-head h2 { font-size: 1.35rem; margin: 0; }
+  .guide-meta {
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    color: var(--peach);
+    letter-spacing: 0.04em;
+  }
+  .guide-item p { margin: 0.45rem 0 0; line-height: 1.6; }
+  .guide-note-ar { color: var(--text-3); text-align: left; }
+  .guide-ar {
+    max-width: 46rem;
+    margin: 2.5rem 0;
+    padding: 1.6rem;
+    background: var(--card);
+    border: 1px solid var(--stroke);
+    border-radius: var(--r-lg);
+    text-align: right;
+  }
+  .guide-ar h2 { font-size: 1.5rem; margin-top: 0; }
+  .guide-ar p { color: var(--text-2); line-height: 1.8; }
+  .guide-disclaimer { max-width: 46rem; line-height: 1.6; margin-bottom: 2.5rem; }
+  .guide-related-kicker { margin-top: 3.5rem; }
+  .guide-related { margin-top: 1.4rem; }
+  .guide-related h3 a { color: var(--text); text-decoration: none; }
+  .guide-related h3 a:hover { color: var(--violet-soft); }
+</style>

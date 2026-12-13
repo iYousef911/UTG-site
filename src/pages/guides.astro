@@ -1,0 +1,99 @@
+---
+import Base from "../layouts/Base.astro";
+import StoreBadge from "../components/StoreBadge.astro";
+import { guides, GUIDES_UPDATED } from "../data/guides";
+import { SITE } from "../config";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "UTG Game Guides",
+  description:
+    "Bilingual game guides from UTG: 2027 release calendars, platform lists, genre picks and gaming setup checklists.",
+  url: `${SITE.url}/guides`,
+  numberOfItems: guides.length,
+  itemListElement: guides.map((guide, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: guide.titleEn,
+    url: `${SITE.url}/guides/${guide.slug}`,
+  })),
+};
+---
+
+<Base
+  title="Game Guides"
+  description="Bilingual game guides from UTG: January 2027 release calendar, biggest games of 2027, PS5, Xbox, Switch 2 and Steam lists, RPG and horror picks, cozy games and gaming setup checklists."
+  path="/guides"
+  jsonLd={jsonLd}
+>
+  <section class="wrap page-hero">
+    <p class="kicker">Guides · أدلة الألعاب</p>
+    <h1>Game guides for <span class="gradient-text">what's next</span></h1>
+    <p>
+      Release calendars, platform lists and setup checklists — in English and
+      Arabic. Save a list, then follow the games in UTG so launch day never
+      sneaks up on you.
+    </p>
+    <p class="updated">Last updated: {GUIDES_UPDATED}</p>
+    <div class="hero-actions">
+      <StoreBadge source="guides-index" />
+      <a class="btn btn-ghost" href="/features">Explore the app</a>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="grid grid-3">
+      {
+        guides.map((guide) => (
+          <article class="card guide-card">
+            <p class="limit">{guide.kicker}</p>
+            <h2><a href={`/guides/${guide.slug}`}>{guide.titleEn}</a></h2>
+            <p class="guide-card-ar" lang="ar" dir="rtl">{guide.titleAr}</p>
+            <p>{guide.description}</p>
+            <a class="guide-card-link" href={`/guides/${guide.slug}`}>
+              Read the guide →
+            </a>
+          </article>
+        ))
+      }
+    </div>
+
+    <p class="fine guide-index-note">
+      Release dates can change — each guide shows when it was last updated, and
+      the publisher or store page is always the final word before launch.
+    </p>
+
+    <div class="cta-band">
+      <div>
+        <p class="kicker">UTG Game Release</p>
+        <h2>Never miss a launch or a sale</h2>
+        <p>
+          Release countdowns, wishlist alerts and price tracking for the games
+          you care about — free on iPhone, iPad and Apple Watch.
+        </p>
+      </div>
+      <StoreBadge source="guides-index-cta" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-card h2 { font-size: 1.3rem; margin-bottom: 0.35rem; }
+  .guide-card h2 a { color: var(--text); text-decoration: none; }
+  .guide-card h2 a:hover { color: var(--violet-soft); }
+  .guide-card-ar {
+    color: var(--violet-soft);
+    text-align: left;
+    margin: 0 0 0.7rem;
+  }
+  .guide-card-link {
+    display: inline-block;
+    margin-top: 0.9rem;
+    font-weight: 650;
+    color: var(--peach);
+    text-decoration: none;
+  }
+  .guide-card-link:hover { text-decoration: underline; }
+  .guide-index-note { margin: 2rem 0; line-height: 1.6; }
+</style>
