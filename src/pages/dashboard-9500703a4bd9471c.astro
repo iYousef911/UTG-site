@@ -1,0 +1,53 @@
+---
+import Base from "../layouts/Base.astro";
+import { DASHBOARD } from "../data/dashboard";
+---
+
+<Base
+  title="لوحة تحكم UTG"
+  description="Private UTG dashboard"
+  path="/dashboard-9500703a4bd9471c"
+  lang="ar"
+  dir="rtl"
+  noindex={true}
+>
+  <section class="wrap section">
+    <p class="kicker">UTG Dashboard</p>
+    <h1>لوحة تحكم UTG</h1>
+    <p class="fine">آخر تحديث: {DASHBOARD.updated} · صفحة مخفية — لا تشارك رابطها</p>
+
+    <h2>القمع</h2>
+    <div class="grid grid-3" style="margin-top:1rem">
+      {DASHBOARD.funnel.map((stage) => (
+        <article class="card">
+          <p class="limit">{stage.label}</p>
+          <h3>{stage.value ?? "بانتظار الأرقام"}</h3>
+        </article>
+      ))}
+    </div>
+
+    <h2 style="margin-top:2.5rem">جدول نشر الـPins</h2>
+    <div class="grid grid-3" style="margin-top:1rem">
+      {DASHBOARD.pins.map(([n, title, when]) => (
+        <article class="card">
+          <p class="limit">Pin {n}</p>
+          <h3>{title}</h3>
+          <p>{when}</p>
+        </article>
+      ))}
+    </div>
+
+    <h2 style="margin-top:2.5rem">ملاحظات</h2>
+    <ul class="check-list">
+      {DASHBOARD.notes.map((note) => <li>{note}</li>)}
+    </ul>
+
+    <p style="margin-top:2rem">
+      <a href="https://www.pinterest.com/utgapp/" target="_blank" rel="noopener">Pinterest @utgapp</a>
+      {" · "}
+      <a href="/guides">صفحات الأدلة</a>
+      {" · "}
+      <a href="https://affiliate-program.amazon.sa" target="_blank" rel="noopener">Amazon Associates</a>
+    </p>
+  </section>
+</Base>

@@ -103,7 +103,7 @@ const NOT_IN_SITEMAP = new Set([
   "/game", "/game/1942", "/favorites", "/watchlist", "/search",
   "/upcoming", "/discover", "/collections", "/deals", "/free-games",
   "/news", "/events", "/play-next", "/price-watch", "/premium",
-  "/status", "/404", "/steam-callback",
+  "/status", "/404", "/steam-callback", "/dashboard-9500703a4bd9471c",
 ]);
 
 // Deploy: push main to GitHub. Hostinger VPS (Coolify) builds the Dockerfile
