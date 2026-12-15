@@ -8,6 +8,7 @@ export interface GuideItem {
 export interface GuideProduct {
   name: string;
   asin: string;
+  image: string;
   priceSar: string;
   rating: string;
   reviews: string;
@@ -299,6 +300,7 @@ export const guides: Guide[] = [
       {
         name: "PlayStation DualSense Edge Wireless Controller (KSA)",
         asin: "B0BKQLX36P",
+        image: "https://m.media-amazon.com/images/I/51Y9k9x9zQL._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 798.77",
         rating: "4.3",
         reviews: "624",
@@ -308,6 +310,7 @@ export const guides: Guide[] = [
       {
         name: "Razer BlackShark V3 X HyperSpeed Wireless Headset",
         asin: "B0F8S6XT19",
+        image: "https://m.media-amazon.com/images/I/71sE3pJcK2L._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 469",
         rating: "4.4",
         reviews: "163",
@@ -317,6 +320,7 @@ export const guides: Guide[] = [
       {
         name: "OIVO PS5 Controller Charging Dock",
         asin: "B08S3FMVV7",
+        image: "https://m.media-amazon.com/images/I/61xY3Q1zJwL._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 62.09",
         rating: "4.4",
         reviews: "19,477",
@@ -326,6 +330,7 @@ export const guides: Guide[] = [
       {
         name: "SOULWIT Cable Management Kit",
         asin: "B0928VJDZ3",
+        image: "https://m.media-amazon.com/images/I/81Q2vJ9QkPL._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 69",
         rating: "4.6",
         reviews: "8,159",
@@ -335,6 +340,7 @@ export const guides: Guide[] = [
       {
         name: "BenQ EW270Q 27\" QHD 200Hz Gaming Monitor",
         asin: "B0FW6QPF1W",
+        image: "https://m.media-amazon.com/images/I/71nX5kJzKRL._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 699",
         rating: "4.6",
         reviews: "66",
@@ -371,6 +377,7 @@ export const guides: Guide[] = [
       {
         name: "Govee RGBIC LED Strip Light 5m (Smart WiFi)",
         asin: "B09BVGTS8Y",
+        image: "https://m.media-amazon.com/images/I/71Q2vJ9QkPL._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 111.99",
         rating: "4.5",
         reviews: "631",
@@ -380,6 +387,7 @@ export const guides: Guide[] = [
       {
         name: "VASAGLE Wall Shelves (Set of 3)",
         asin: "B07NPKD6GM",
+        image: "https://m.media-amazon.com/images/I/81pQ2vJ9QkL._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 88.99",
         rating: "4.6",
         reviews: "5,450",
@@ -389,6 +397,7 @@ export const guides: Guide[] = [
       {
         name: "VASAGLE Electric Height-Adjustable Desk 100×60 cm",
         asin: "B0FHK4VWX2",
+        image: "https://m.media-amazon.com/images/I/71xY3Q1zJwL._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 467.99",
         rating: "4.6",
         reviews: "739",
@@ -398,6 +407,7 @@ export const guides: Guide[] = [
       {
         name: "PlayStation PS5 Vertical Stand (KSA)",
         asin: "B0CMXKVZDX",
+        image: "https://m.media-amazon.com/images/I/61nX5kJzKRL._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 177",
         rating: "4.6",
         reviews: "1,585",
@@ -407,6 +417,7 @@ export const guides: Guide[] = [
       {
         name: "Cinati Under-Desk Cable Tray (No Drill)",
         asin: "B0BPLRX32S",
+        image: "https://m.media-amazon.com/images/I/81vGseJ4e6L._AC_UF1000,1000_QL80_.jpg",
         priceSar: "SAR 39.99",
         rating: "4.5",
         reviews: "4,343",
