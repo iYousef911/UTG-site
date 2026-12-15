@@ -61,7 +61,7 @@ export const guides: Guide[] = [
       {
         name: "PlayStation DualSense Wireless Controller (KSA, White)",
         asin: "B0CSKR81S2",
-        image: "https://m.media-amazon.com/images/I/51c1fP3t7iL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg",
+        image: "/assets/products/B0CSKR81S2.jpg",
         priceSar: "SAR 318.26",
         rating: "4.5",
         reviews: "3,132",
@@ -71,7 +71,7 @@ export const guides: Guide[] = [
       {
         name: "Razer BlackShark V2 X Gaming Headset",
         asin: "B086PKMZ21",
-        image: "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B086PKMZ21.jpg",
         priceSar: "SAR 159.29",
         rating: "4.0",
         reviews: "19,562",
@@ -81,7 +81,7 @@ export const guides: Guide[] = [
       {
         name: "WD_BLACK SN7100 NVMe SSD 1TB",
         asin: "B0DN7CYYSD",
-        image: "https://m.media-amazon.com/images/I/61NFXgpvbNL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0DN7CYYSD.jpg",
         priceSar: "SAR 669.96",
         rating: "4.8",
         reviews: "3,060",
@@ -118,7 +118,7 @@ export const guides: Guide[] = [
       {
         name: "PlayStation DualSense Edge Wireless Controller",
         asin: "B0BSYFB99D",
-        image: "https://m.media-amazon.com/images/I/51f0y8wW-3L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0BSYFB99D.jpg",
         priceSar: "SAR 875",
         rating: "4.2",
         reviews: "44,317",
@@ -128,7 +128,7 @@ export const guides: Guide[] = [
       {
         name: "Razer BlackShark V3 Pro Wireless ANC Headset (Xbox)",
         asin: "B0F8S274PX",
-        image: "https://m.media-amazon.com/images/I/61+UoG5FZ0L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0F8S274PX.jpg",
         priceSar: "SAR 1,089",
         rating: "4.3",
         reviews: "152",
@@ -138,7 +138,7 @@ export const guides: Guide[] = [
       {
         name: "Samsung 990 PRO 2TB NVMe SSD",
         asin: "B0B9C4DKKG",
-        image: "https://m.media-amazon.com/images/I/61gXVQYIA+L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0B9C4DKKG.jpg",
         priceSar: "SAR 2,042.01",
         rating: "4.6",
         reviews: "7,930",
@@ -175,7 +175,7 @@ export const guides: Guide[] = [
       {
         name: "PlayStation DualSense Wireless Controller (KSA, White)",
         asin: "B0CSKR81S2",
-        image: "https://m.media-amazon.com/images/I/51c1fP3t7iL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg",
+        image: "/assets/products/B0CSKR81S2.jpg",
         priceSar: "SAR 318.26",
         rating: "4.5",
         reviews: "3,132",
@@ -185,7 +185,7 @@ export const guides: Guide[] = [
       {
         name: "Crucial P310 1TB PS5 SSD with Heatsink",
         asin: "B0DQ9K7S1Q",
-        image: "https://m.media-amazon.com/images/I/71P9aD1sOeL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0DQ9K7S1Q.jpg",
         priceSar: "SAR 952.70",
         rating: "4.8",
         reviews: "705",
@@ -195,7 +195,7 @@ export const guides: Guide[] = [
       {
         name: "OIVO PS5 Controller Charging Dock",
         asin: "B08S3FMVV7",
-        image: "https://m.media-amazon.com/images/I/71pTQd9hMNL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B08S3FMVV7.jpg",
         priceSar: "SAR 62.09",
         rating: "4.4",
         reviews: "19,477",
@@ -232,7 +232,7 @@ export const guides: Guide[] = [
       {
         name: "Xbox Core Controller — Carbon Black",
         asin: "B08DF248LD",
-        image: "https://m.media-amazon.com/images/I/61zVMzV+KBL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B08DF248LD.jpg",
         priceSar: "SAR 239",
         rating: "4.6",
         reviews: "27,812",
@@ -242,7 +242,7 @@ export const guides: Guide[] = [
       {
         name: "Razer BlackShark V3 Pro Wireless ANC Headset (Xbox)",
         asin: "B0F8S274PX",
-        image: "https://m.media-amazon.com/images/I/61+UoG5FZ0L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0F8S274PX.jpg",
         priceSar: "SAR 1,089",
         rating: "4.3",
         reviews: "152",
@@ -252,7 +252,7 @@ export const guides: Guide[] = [
       {
         name: "WD_BLACK P10 2TB Game Drive for Xbox",
         asin: "B08NDSNVD4",
-        image: "https://m.media-amazon.com/images/I/81h3EILo6OL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B08NDSNVD4.jpg",
         priceSar: "SAR 616.31",
         rating: "4.6",
         reviews: "2,102",
@@ -289,7 +289,7 @@ export const guides: Guide[] = [
       {
         name: "Nintendo Switch 2 Carrying Case & Screen Protector (KSA)",
         asin: "B0F4DWGPMY",
-        image: "https://m.media-amazon.com/images/I/61u2T5zQ+RL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0F4DWGPMY.jpg",
         priceSar: "SAR 129",
         rating: "4.6",
         reviews: "27",
@@ -299,7 +299,7 @@ export const guides: Guide[] = [
       {
         name: "SanDisk microSD Express 256GB",
         asin: "B0DFQGVLYF",
-        image: "https://m.media-amazon.com/images/I/61bQ8T8OQWL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0DFQGVLYF.jpg",
         priceSar: "SAR 285",
         rating: "4.7",
         reviews: "1,198",
@@ -309,7 +309,7 @@ export const guides: Guide[] = [
       {
         name: "Nintendo Switch 2 Pro Controller (KSA)",
         asin: "B0F4DX8WKH",
-        image: "https://m.media-amazon.com/images/I/61i4WR7HNFL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0F4DX8WKH.jpg",
         priceSar: "SAR 359",
         rating: "4.8",
         reviews: "46",
@@ -346,7 +346,7 @@ export const guides: Guide[] = [
       {
         name: "JSAUX Steam Deck Carrying Case",
         asin: "B0BRK96DJX",
-        image: "https://m.media-amazon.com/images/I/71b9y3C3pWL._AC_AIweblab1006854,T4_SF400,400_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0BRK96DJX.jpg",
         priceSar: "SAR 96.89",
         rating: "4.7",
         reviews: "2,251",
@@ -356,7 +356,7 @@ export const guides: Guide[] = [
       {
         name: "Logitech G502 HERO Gaming Mouse",
         asin: "B07GS6ZB7T",
-        image: "https://m.media-amazon.com/images/I/61mpMH5TzkL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B07GS6ZB7T.jpg",
         priceSar: "SAR 124",
         rating: "4.5",
         reviews: "39,738",
@@ -366,7 +366,7 @@ export const guides: Guide[] = [
       {
         name: "Samsung 990 PRO 2TB NVMe SSD",
         asin: "B0B9C4DKKG",
-        image: "https://m.media-amazon.com/images/I/61gXVQYIA+L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0B9C4DKKG.jpg",
         priceSar: "SAR 2,042.01",
         rating: "4.6",
         reviews: "7,930",
@@ -403,7 +403,7 @@ export const guides: Guide[] = [
       {
         name: "Clair Obscur: Expedition 33 (PS5)",
         asin: "B0F5BMSKYY",
-        image: "https://m.media-amazon.com/images/I/81C2v6L9GUL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0F5BMSKYY.jpg",
         priceSar: "SAR 227.36",
         rating: "4.6",
         reviews: "100",
@@ -413,7 +413,7 @@ export const guides: Guide[] = [
       {
         name: "Final Fantasy VII Remake + Rebirth Twin Pack (PS5)",
         asin: "B0FV99DPKP",
-        image: "https://m.media-amazon.com/images/I/81K8YjJ6RSL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0FV99DPKP.jpg",
         priceSar: "SAR 306.81",
         rating: "4.4",
         reviews: "94",
@@ -423,7 +423,7 @@ export const guides: Guide[] = [
       {
         name: "Metaphor: ReFantazio (PS5)",
         asin: "B0D2HNL8V9",
-        image: "https://m.media-amazon.com/images/I/91cQ02D+e6L._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0D2HNL8V9.jpg",
         priceSar: "SAR 238.33",
         rating: "4.8",
         reviews: "371",
@@ -460,7 +460,7 @@ export const guides: Guide[] = [
       {
         name: "Elden Ring: Shadow of the Erdtree Edition (PS5)",
         asin: "B0CW3JPZGD",
-        image: "https://m.media-amazon.com/images/I/51x6U4n9xWL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0CW3JPZGD.jpg",
         priceSar: "SAR 234.94",
         rating: "4.3",
         reviews: "213",
@@ -470,7 +470,7 @@ export const guides: Guide[] = [
       {
         name: "Lies of P (PS5)",
         asin: "B0BX3PXWRG",
-        image: "https://m.media-amazon.com/images/I/81v9uP0hG1L._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0BX3PXWRG.jpg",
         priceSar: "SAR 147.96",
         rating: "4.7",
         reviews: "305",
@@ -480,7 +480,7 @@ export const guides: Guide[] = [
       {
         name: "Black Myth: Wukong (PS5)",
         asin: "B0DKFDQ767",
-        image: "https://m.media-amazon.com/images/I/91Y6QkR6kPL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0DKFDQ767.jpg",
         priceSar: "SAR 269.66",
         rating: "4.6",
         reviews: "496",
@@ -517,7 +517,7 @@ export const guides: Guide[] = [
       {
         name: "Resident Evil 4 Gold Edition (PS5)",
         asin: "B0CV7Z6M8K",
-        image: "https://m.media-amazon.com/images/I/81EwQkC+TbL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0CV7Z6M8K.jpg",
         priceSar: "SAR 135",
         rating: "5.0",
         reviews: "8",
@@ -527,7 +527,7 @@ export const guides: Guide[] = [
       {
         name: "Silent Hill 2 (PS5)",
         asin: "B0CMHHNV2H",
-        image: "https://m.media-amazon.com/images/I/71KuwnbrZtL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0CMHHNV2H.jpg",
         priceSar: "SAR 261",
         rating: "4.6",
         reviews: "318",
@@ -537,7 +537,7 @@ export const guides: Guide[] = [
       {
         name: "Razer BlackShark V2 X Gaming Headset",
         asin: "B086PKMZ21",
-        image: "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B086PKMZ21.jpg",
         priceSar: "SAR 159.29",
         rating: "4.0",
         reviews: "19,562",
@@ -574,7 +574,7 @@ export const guides: Guide[] = [
       {
         name: "Stardew Valley (Nintendo Switch)",
         asin: "B08FJQBCXY",
-        image: "https://m.media-amazon.com/images/I/51Mv3Xdem8L._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B08FJQBCXY.jpg",
         priceSar: "SAR 193.94",
         rating: "4.8",
         reviews: "519",
@@ -584,7 +584,7 @@ export const guides: Guide[] = [
       {
         name: "Animal Crossing: New Horizons (Switch, KSA)",
         asin: "B07SL6ZXBL",
-        image: "https://m.media-amazon.com/images/I/81KtQcxwLSL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B07SL6ZXBL.jpg",
         priceSar: "SAR 254",
         rating: "4.8",
         reviews: "72,792",
@@ -594,7 +594,7 @@ export const guides: Guide[] = [
       {
         name: "Hello Kitty Island Adventure (Switch)",
         asin: "B0FHQM1NV4",
-        image: "https://m.media-amazon.com/images/I/71xrcFygvbL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0FHQM1NV4.jpg",
         priceSar: "SAR 168.78",
         rating: "4.8",
         reviews: "131",
@@ -630,7 +630,7 @@ export const guides: Guide[] = [
       {
         name: "PlayStation DualSense Edge Wireless Controller (KSA)",
         asin: "B0BKQLX36P",
-        image: "https://m.media-amazon.com/images/I/61V4tX+q+aL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0BKQLX36P.jpg",
         priceSar: "SAR 798.77",
         rating: "4.3",
         reviews: "624",
@@ -640,7 +640,7 @@ export const guides: Guide[] = [
       {
         name: "Razer BlackShark V3 X HyperSpeed Wireless Headset",
         asin: "B0F8S6XT19",
-        image: "https://m.media-amazon.com/images/I/71sE3mgtD3L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0F8S6XT19.jpg",
         priceSar: "SAR 469",
         rating: "4.4",
         reviews: "163",
@@ -650,7 +650,7 @@ export const guides: Guide[] = [
       {
         name: "OIVO PS5 Controller Charging Dock",
         asin: "B08S3FMVV7",
-        image: "https://m.media-amazon.com/images/I/613AFeks7JL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B08S3FMVV7.jpg",
         priceSar: "SAR 62.09",
         rating: "4.4",
         reviews: "19,477",
@@ -660,7 +660,7 @@ export const guides: Guide[] = [
       {
         name: "SOULWIT Cable Management Kit",
         asin: "B0928VJDZ3",
-        image: "https://m.media-amazon.com/images/I/71O4kWDBRIL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0928VJDZ3.jpg",
         priceSar: "SAR 69",
         rating: "4.6",
         reviews: "8,159",
@@ -670,7 +670,7 @@ export const guides: Guide[] = [
       {
         name: "BenQ EW270Q 27\" QHD 200Hz Gaming Monitor",
         asin: "B0FW6QPF1W",
-        image: "https://m.media-amazon.com/images/I/71+tqferksL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0FW6QPF1W.jpg",
         priceSar: "SAR 699",
         rating: "4.6",
         reviews: "66",
@@ -707,7 +707,7 @@ export const guides: Guide[] = [
       {
         name: "Govee RGBIC LED Strip Light 5m (Smart WiFi)",
         asin: "B09BVGTS8Y",
-        image: "https://m.media-amazon.com/images/I/713gXVK6vvL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B09BVGTS8Y.jpg",
         priceSar: "SAR 111.99",
         rating: "4.5",
         reviews: "631",
@@ -717,7 +717,7 @@ export const guides: Guide[] = [
       {
         name: "VASAGLE Wall Shelves (Set of 3)",
         asin: "B07NPKD6GM",
-        image: "https://m.media-amazon.com/images/I/715cdM6vPUL._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B07NPKD6GM.jpg",
         priceSar: "SAR 88.99",
         rating: "4.6",
         reviews: "5,450",
@@ -727,7 +727,7 @@ export const guides: Guide[] = [
       {
         name: "VASAGLE Electric Height-Adjustable Desk 100×60 cm",
         asin: "B0FHK4VWX2",
-        image: "https://m.media-amazon.com/images/I/71WDUPpIx0L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0FHK4VWX2.jpg",
         priceSar: "SAR 467.99",
         rating: "4.6",
         reviews: "739",
@@ -737,7 +737,7 @@ export const guides: Guide[] = [
       {
         name: "PlayStation PS5 Vertical Stand (KSA)",
         asin: "B0CMXKVZDX",
-        image: "https://m.media-amazon.com/images/I/51TSOmQAZiL._AC_UF894,1000_QL80_.jpg",
+        image: "/assets/products/B0CMXKVZDX.jpg",
         priceSar: "SAR 177",
         rating: "4.6",
         reviews: "1,585",
@@ -747,7 +747,7 @@ export const guides: Guide[] = [
       {
         name: "Cinati Under-Desk Cable Tray (No Drill)",
         asin: "B0BPLRX32S",
-        image: "https://m.media-amazon.com/images/I/81vGseJ4e6L._AC_AIweblab1006854,T4_SF700,700_PQ65_.jpg?aicid=detailPage-mediaBlock",
+        image: "/assets/products/B0BPLRX32S.jpg",
         priceSar: "SAR 39.99",
         rating: "4.5",
         reviews: "4,343",

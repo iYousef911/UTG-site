@@ -3,6 +3,7 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
+RUN for f in public/assets/products/*.jpg.b64; do base64 -d "$f" > "${f%.b64}"; done
 RUN npm run build
 
 FROM caddy:2-alpine
