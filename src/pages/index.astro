@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import StoreBadge from "../components/StoreBadge.astro";
 import Faq from "../components/Faq.astro";
+import Lottie from "../components/Lottie.astro";
 import { SITE } from "../config";
 
 const faqs = [
@@ -109,6 +110,28 @@ const stripHtml = (value: string) => value.replace(/<[^>]+>/g, "");
       <a class="btn btn-ghost btn-sm" href="/upcoming">Full calendar</a>
     </div>
     <div class="rail" data-rail="soon"></div>
+  </section>
+
+  <section class="wrap section">
+    <p class="kicker">How it works</p>
+    <h2>Browse. Follow. Get notified.</h2>
+    <div class="loop" style="margin-top:1.6rem">
+      <article>
+        <Lottie src="/lottie/browse.lottie" size="md" />
+        <h3>Browse what's coming</h3>
+        <p>Every upcoming release across PS5, Xbox, Switch 2 and PC — one calendar, no ten tabs.</p>
+      </article>
+      <article>
+        <Lottie src="/lottie/follow.lottie" size="md" />
+        <h3>Follow your games</h3>
+        <p>Tap follow and each game lands on your Home screen with a live countdown.</p>
+      </article>
+      <article>
+        <Lottie src="/lottie/notify.lottie" size="md" />
+        <h3>Never miss launch day</h3>
+        <p>Launch-morning alerts and price-drop notifications do the remembering for you.</p>
+      </article>
+    </div>
   </section>
 
   <section class="wrap section" id="features">

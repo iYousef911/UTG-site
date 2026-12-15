@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import StoreBadge from "../../components/StoreBadge.astro";
+import Lottie from "../../components/Lottie.astro";
 import { guides, guideBySlug, GUIDES_UPDATED, type Guide } from "../../data/guides";
 import { SITE } from "../../config";
 
@@ -147,6 +148,7 @@ const jsonLd = {
 
     <div class="cta-band">
       <div>
+        <Lottie src="/lottie/notify.lottie" size="sm" />
         <p class="kicker">UTG Game Release</p>
         <h2>Track every launch in the app</h2>
         <p>
