@@ -3,15 +3,16 @@ import { SITE } from "../config";
 
 interface Props {
   source?: string;
+  href?: string;
 }
 
-const { source = "unknown" } = Astro.props;
+const { source = "unknown", href = SITE.appStore } = Astro.props;
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 ---
 
 <a
   class="store-badge"
-  href={SITE.appStore}
+  href={href}
   data-umami-event="app-store"
   data-umami-event-source={source}
   data-umami-event-path={path}

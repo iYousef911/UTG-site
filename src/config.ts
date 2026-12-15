@@ -9,6 +9,7 @@ export const SITE = {
   legalName: "Yad3V",
   country: "Saudi Arabia",
   appStore: "https://apps.apple.com/app/utg-up-to-game-pro/id1480143119",
+  appStorePinterest: "https://apps.apple.com/app/apple-store/id1480143119?pt=2081421&ct=pinterest-utg&mt=8",
   appId: "1480143119",
   umamiSrc: "https://umami.yadev.tech/script.js",
   umamiId: "3b7d6b0b-5875-4dd4-8713-8d16aa405279",

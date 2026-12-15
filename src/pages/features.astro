@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import StoreBadge from "../components/StoreBadge.astro";
+import { SITE } from "../config";
 import WatchComplication from "../components/WatchComplication.astro";
 import AiThread from "../components/AiThread.astro";
 import BuyWaitLight from "../components/BuyWaitLight.astro";
@@ -18,7 +19,7 @@ import UpcomingWidget from "../components/UpcomingWidget.astro";
     <h1>Everything you need to <span class="gradient-text">never miss a game</span></h1>
     <p>One app for what's coming, what it costs, and what's worth playing next. Here's every part of it — and what's free versus Pro+.</p>
     <div class="hero-actions">
-      <StoreBadge source="features" />
+      <StoreBadge source="features" href={SITE.appStorePinterest} />
       <a class="btn btn-ghost" href="/pricing">Compare free and Pro+</a>
     </div>
   </section>
