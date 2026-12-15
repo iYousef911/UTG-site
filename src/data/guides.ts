@@ -5,6 +5,16 @@ export interface GuideItem {
   noteAr: string;
 }
 
+export interface GuideProduct {
+  name: string;
+  asin: string;
+  priceSar: string;
+  rating: string;
+  reviews: string;
+  blurbEn: string;
+  blurbAr: string;
+}
+
 export interface Guide {
   slug: string;
   titleEn: string;
@@ -16,6 +26,7 @@ export interface Guide {
   items: GuideItem[];
   related: string[];
   affiliate?: boolean;
+  products?: GuideProduct[];
 }
 
 export const GUIDES_UPDATED = "December 13, 2026";
@@ -284,6 +295,53 @@ export const guides: Guide[] = [
       { name: "Charging dock", meta: "Tidy", noteEn: "Controllers always charged, always in the same place.", noteAr: "يدات مشحونة دائمًا وفي مكانها دائمًا." },
       { name: "Cable management", meta: "Tidy", noteEn: "A tray and velcro ties turn cable spaghetti into a clean desk.", noteAr: "صينية وأربطة تحوّل فوضى الكيابل إلى مكتب نظيف." },
     ],
+    products: [
+      {
+        name: "PlayStation DualSense Edge Wireless Controller (KSA)",
+        asin: "B0BKQLX36P",
+        priceSar: "SAR 798.77",
+        rating: "4.3",
+        reviews: "624",
+        blurbEn: "Sony's pro controller with remappable back buttons, adjustable triggers and swappable stick modules — the biggest feel upgrade on this list.",
+        blurbAr: "يد سوني الاحترافية بأزرار خلفية قابلة للتخصيص وزنادات قابلة للتعديل — أكبر ترقية في إحساس اللعب في القائمة.",
+      },
+      {
+        name: "Razer BlackShark V3 X HyperSpeed Wireless Headset",
+        asin: "B0F8S6XT19",
+        priceSar: "SAR 469",
+        rating: "4.4",
+        reviews: "163",
+        blurbEn: "Lightweight 270g wireless headset for PS5 and PC with 2.4GHz and Bluetooth, built for clear positional audio.",
+        blurbAr: "سماعة لاسلكية خفيفة (270غ) لبلايستيشن 5 والكمبيوتر باتصال 2.4GHz وبلوتوث وصوت اتجاهي واضح.",
+      },
+      {
+        name: "OIVO PS5 Controller Charging Dock",
+        asin: "B08S3FMVV7",
+        priceSar: "SAR 62.09",
+        rating: "4.4",
+        reviews: "19,477",
+        blurbEn: "Fast-charging station for two DualSense controllers, so a charged pad is always waiting in the same spot.",
+        blurbAr: "قاعدة شحن سريع ليدتين DualSense، عشان تلقى يد مشحونة جاهزة دائمًا في نفس المكان.",
+      },
+      {
+        name: "SOULWIT Cable Management Kit",
+        asin: "B0928VJDZ3",
+        priceSar: "SAR 69",
+        rating: "4.6",
+        reviews: "8,159",
+        blurbEn: "Sleeves, adhesive clips and ties — everything needed to make desk and TV cables disappear in one pass.",
+        blurbAr: "أكمام ومشابك لاصقة وأربطة — كل ما تحتاجه لإخفاء كيابل المكتب والتلفزيون مرة واحدة.",
+      },
+      {
+        name: "BenQ EW270Q 27\" QHD 200Hz Gaming Monitor",
+        asin: "B0FW6QPF1W",
+        priceSar: "SAR 699",
+        rating: "4.6",
+        reviews: "66",
+        blurbEn: "27-inch 1440p panel at 200Hz with USB-C — unlocks high-frame-rate modes on PS5, Xbox, Switch 2 and PC.",
+        blurbAr: "شاشة 27 بوصة بدقة 1440p وتردد 200Hz مع USB-C — تفتح أوضاع الإطارات العالية على كل المنصات.",
+      },
+    ],
     related: ["small-gaming-room-setup", "cozy-games", "steam-wishlist-2027"],
   },
   {
@@ -308,6 +366,53 @@ export const guides: Guide[] = [
       { name: "LED light strip", meta: "Ambience", noteEn: "Bias lighting behind the screen reduces eye strain and looks great.", noteAr: "إضاءة خلف الشاشة تريح العين وتبدو رائعة." },
       { name: "Vertical console stand", meta: "Space-saver", noteEn: "Standing your console halves its footprint — keep vents clear.", noteAr: "إيقاف الجهاز يقلل مساحته للنصف مع إبقاء التهوية مفتوحة." },
       { name: "Cable tray", meta: "No clutter", noteEn: "Under-desk tray hides power strips and chargers completely.", noteAr: "صينية تحت المكتب تخفي المشتركات والشواحن تمامًا." },
+    ],
+    products: [
+      {
+        name: "Govee RGBIC LED Strip Light 5m (Smart WiFi)",
+        asin: "B09BVGTS8Y",
+        priceSar: "SAR 111.99",
+        rating: "4.5",
+        reviews: "631",
+        blurbEn: "App- and voice-controlled bias lighting for behind your screen — easier on the eyes and instantly makes a small room feel like a setup.",
+        blurbAr: "إضاءة خلف الشاشة تتحكم بها بالتطبيق والصوت — تريح العين وتحوّل الغرفة الصغيرة إلى إعدادات قيمنق.",
+      },
+      {
+        name: "VASAGLE Wall Shelves (Set of 3)",
+        asin: "B07NPKD6GM",
+        priceSar: "SAR 88.99",
+        rating: "4.6",
+        reviews: "5,450",
+        blurbEn: "Three floating shelves that move games, controllers and collectibles up the wall and off your desk.",
+        blurbAr: "ثلاثة رفوف عائمة تنقل الألعاب واليدات والمقتنيات إلى الجدار وتحرر سطح مكتبك.",
+      },
+      {
+        name: "VASAGLE Electric Height-Adjustable Desk 100×60 cm",
+        asin: "B0FHK4VWX2",
+        priceSar: "SAR 467.99",
+        rating: "4.6",
+        reviews: "739",
+        blurbEn: "A compact height-adjustable desk with a small 100×60 cm footprint — not gaming-branded, just the right size for a corner setup, with memory height presets.",
+        blurbAr: "مكتب مدمج قابل لتعديل الارتفاع كهربائيًا بمساحة صغيرة 100×60 سم — ليس مكتب قيمنق مخصصًا، بل الحجم المناسب لركن صغير مع حفظ أوضاع الارتفاع.",
+      },
+      {
+        name: "PlayStation PS5 Vertical Stand (KSA)",
+        asin: "B0CMXKVZDX",
+        priceSar: "SAR 177",
+        rating: "4.6",
+        reviews: "1,585",
+        blurbEn: "Sony's official stand halves your PS5's footprint — keep the vents clear and it is the easiest space win in the room.",
+        blurbAr: "قاعدة سوني الرسمية تقلل مساحة PS5 للنصف — أسهل مكسب مساحة في الغرفة مع إبقاء التهوية مفتوحة.",
+      },
+      {
+        name: "Cinati Under-Desk Cable Tray (No Drill)",
+        asin: "B0BPLRX32S",
+        priceSar: "SAR 39.99",
+        rating: "4.5",
+        reviews: "4,343",
+        blurbEn: "Clamp-on tray that hides power strips and chargers under the desk — no drilling, renter-friendly.",
+        blurbAr: "صينية تثبت بمشبك وتخفي المشتركات والشواحن تحت المكتب — بدون حفر، مناسبة للمستأجرين.",
+      },
     ],
     related: ["gaming-setup-essentials", "cozy-games", "upcoming-switch-2-games-2027"],
   },

@@ -70,6 +70,51 @@ const jsonLd = {
       }
     </ol>
 
+    {
+      guide.products && guide.products.length > 0 && (
+        <section class="guide-products" aria-label="Recommended gear on Amazon.sa">
+          <p class="kicker">Gear picks</p>
+          <h2>Recommended gear on Amazon.sa</h2>
+          <p class="guide-products-ar" lang="ar" dir="rtl">منتجات موصى بها في أمازون السعودية</p>
+          <p class="fine guide-affiliate-disclosure">
+            Affiliate disclosure: the links below are Amazon affiliate links. If you
+            buy through them, UTG may earn a commission at no extra cost to you.
+            Prices checked December 15, 2026 — prices and availability may change.
+          </p>
+          <p class="fine guide-affiliate-disclosure" lang="ar" dir="rtl">
+            إفصاح تسويقي: الروابط التالية روابط أفلييت لأمازون. إذا اشتريت من خلالها
+            فقد يحصل UTG على عمولة دون أي تكلفة إضافية عليك. الأسعار تم التحقق منها
+            في 15 ديسمبر 2026 وقد تتغير.
+          </p>
+          <div class="guide-product-grid">
+            {guide.products.map((product) => (
+              <article class="card guide-product">
+                <h3>{product.name}</h3>
+                <p class="guide-product-rating">
+                  ★ {product.rating} · {product.reviews} ratings
+                </p>
+                <p>{product.blurbEn}</p>
+                <p class="guide-note-ar" lang="ar" dir="rtl">{product.blurbAr}</p>
+                <p class="guide-product-price">
+                  {product.priceSar}
+                  <span class="fine"> · price checked Dec 15, 2026 — may change</span>
+                </p>
+                <p class="fine" lang="ar" dir="rtl">السعر تم التحقق منه في 15 ديسمبر 2026 وقد يتغير</p>
+                <a
+                  class="btn btn-primary btn-sm guide-product-btn"
+                  href={`https://www.amazon.sa/dp/${product.asin}?tag=utg02-21`}
+                  rel="sponsored nofollow noopener"
+                  target="_blank"
+                >
+                  View on Amazon.sa · <span lang="ar">عرض في أمازون السعودية</span>
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
     <div class="guide-ar" lang="ar" dir="rtl">
       <h2>{guide.titleAr}</h2>
       {guide.introAr.map((paragraph) => <p>{paragraph}</p>)}
@@ -82,9 +127,10 @@ const jsonLd = {
       {
         guide.affiliate && (
           <>
-            {" "}Affiliate disclosure: this guide may contain affiliate links in the
-            future; if you buy through them, UTG may earn a commission at no extra
-            cost to you. No affiliate links are live on this page yet.
+            {" "}Affiliate disclosure: this guide contains Amazon affiliate links;
+            if you buy through them, UTG may earn a commission at no extra cost to
+            you. <span lang="ar" dir="rtl">إفصاح تسويقي: يحتوي هذا الدليل روابط
+            أفلييت لأمازون، وقد يحصل UTG على عمولة دون تكلفة إضافية عليك.</span>
           </>
         )
       }
@@ -187,6 +233,29 @@ const jsonLd = {
   }
   .guide-ar h2 { font-size: 1.5rem; margin-top: 0; }
   .guide-ar p { color: var(--text-2); line-height: 1.8; }
+  .guide-products { max-width: 56rem; margin: 2.5rem 0; }
+  .guide-products h2 { margin-bottom: 0.3rem; }
+  .guide-products-ar { color: var(--violet-soft); font-size: 1.15rem; margin: 0 0 0.8rem; text-align: left; }
+  .guide-affiliate-disclosure { line-height: 1.6; margin: 0.4rem 0; max-width: 46rem; }
+  .guide-product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: 1rem;
+    margin-top: 1.4rem;
+  }
+  .guide-product { display: flex; flex-direction: column; }
+  .guide-product h3 { font-size: 1.1rem; margin: 0 0 0.4rem; }
+  .guide-product p { margin: 0.35rem 0 0; line-height: 1.6; }
+  .guide-product-rating {
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    color: var(--peach);
+    letter-spacing: 0.04em;
+  }
+  .guide-product-price { font-weight: 700; color: var(--text); }
+  .guide-product-price .fine { font-weight: 400; }
+  .guide-product-btn { margin-top: auto; align-self: flex-start; }
+  .guide-product > p:last-of-type { margin-bottom: 1rem; }
   .guide-disclaimer { max-width: 46rem; line-height: 1.6; margin-bottom: 2.5rem; }
   .guide-related-kicker { margin-top: 3.5rem; }
   .guide-related { margin-top: 1.4rem; }
