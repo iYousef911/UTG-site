@@ -44,10 +44,39 @@ function rewrite(pathname) {
   return { file: pathname };
 }
 
+function redirect(res, location) {
+  send(res, 301, { Location: location, "Cache-Control": "public, max-age=3600" }, "");
+}
+
 createServer(async (req, res) => {
   const url = new URL(req.url || "/", `http://${req.headers.host}`);
   let pathname = decodeURIComponent(url.pathname);
-  if (pathname.length > 1 && pathname.endsWith("/")) pathname = pathname.slice(0, -1);
+  const query = url.search || "";
+
+  // Canonical redirects (SEO): www -> apex, .html -> clean, trailing slash,
+  // /index.html -> /, /sitemap.xml -> /sitemap-index.xml.
+  // AASA must keep serving 200 with no redirect (Universal Links).
+  const hostHeader = (req.headers["x-forwarded-host"] || req.headers.host || "").split(":")[0];
+  if (hostHeader === "www.utg.yadev.tech") {
+    redirect(res, `https://utg.yadev.tech${pathname}${query}`);
+    return;
+  }
+  if (pathname === "/sitemap.xml") {
+    redirect(res, `/sitemap-index.xml${query}`);
+    return;
+  }
+  if (pathname === "/index.html") {
+    redirect(res, `/${query}`);
+    return;
+  }
+  if (pathname.length > 1 && pathname.endsWith("/")) {
+    redirect(res, `${pathname.slice(0, -1)}${query}`);
+    return;
+  }
+  if (pathname.endsWith(".html") && pathname !== "/404.html" && !/^\/google[0-9a-f]+\.html$/.test(pathname)) {
+    redirect(res, `${pathname.slice(0, -5)}${query}`);
+    return;
+  }
 
   if (pathname === "/api/status.json") {
     try {
