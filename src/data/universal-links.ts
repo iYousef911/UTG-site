@@ -103,5 +103,21 @@ will not hand off; try the link from Notes or Messages after install.
 - ${siteUrl}/terms
 - ${siteUrl}/subscription
 - ${siteUrl}/universal-links
+
+## Game guides (bilingual Arabic/English)
+
+- ${siteUrl}/guides — index of all guides
+- ${siteUrl}/guides/game-releases-january-2027 — January 2027 game releases
+- ${siteUrl}/guides/biggest-games-2027 — biggest games of 2027
+- ${siteUrl}/guides/upcoming-ps5-games-2027 — upcoming PS5 games 2027
+- ${siteUrl}/guides/upcoming-xbox-games-2027 — upcoming Xbox games 2027
+- ${siteUrl}/guides/upcoming-switch-2-games-2027 — upcoming Switch 2 games 2027
+- ${siteUrl}/guides/upcoming-rpg-games-2027 — upcoming RPGs 2027
+- ${siteUrl}/guides/upcoming-horror-games-2027 — upcoming horror games 2027
+- ${siteUrl}/guides/cozy-games — cozy games
+- ${siteUrl}/guides/games-like-elden-ring — games like Elden Ring
+- ${siteUrl}/guides/steam-wishlist-2027 — Steam wishlist 2027
+- ${siteUrl}/guides/gaming-setup-essentials — gaming setup essentials
+- ${siteUrl}/guides/small-gaming-room-setup — small gaming room setup
 `;
 }
