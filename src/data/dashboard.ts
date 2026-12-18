@@ -32,6 +32,15 @@ export const DASHBOARD = {
     ["13", "لا تفوّت موعد إصدار أي لعبة", "مجدول 21 ديسمبر 12:00"],
     ["14", "تتبّع أسعار الألعاب والعروض", "مجدول 21 ديسمبر 19:00"],
   ],
+  channels: [
+    ["إنستقرام @iyousef911", "https://www.instagram.com/reel/DhD0CYJO5Fd/"],
+    ["إنستقرام @yad3v", "https://www.instagram.com/reel/DhD0HJZOMgg/"],
+    ["يوتيوب Shorts", "https://www.youtube.com/shorts/uRrQJvybK_I"],
+    ["Threads", "https://www.threads.com/@iyousef911/post/DhD0MDuu4Ia"],
+    ["Pinterest @utgapp", "https://www.pinterest.com/pin/232920611975947629/"],
+    ["تيك توك @iyousef911", "https://www.tiktok.com/@iyousef911/video/7720501111785966868"],
+    ["فيسبوك", "https://facebook.com/reel/1751125189687131/"],
+  ],
   notes: [
     "فحص اكتمال الـ14 Pin وأرقام Pinterest: صباح 22 ديسمبر.",
     "أرقام Pinterest أعلاه لآخر 30 يومًا حتى 18 ديسمبر؛ Umami وأمازون وApp Store Connect لم تُقرأ بعد (Umami رفض تسجيل الدخول المحفوظ، وأمازون يطلب رمز تحقق بخطوتين، ولا تسجيل دخول محفوظ لـ Apple) فبقيت «بانتظار الأرقام».",

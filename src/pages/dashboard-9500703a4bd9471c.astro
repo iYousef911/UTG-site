@@ -1,6 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
 import { DASHBOARD } from "../data/dashboard";
+
+const kpis = DASHBOARD.funnel.slice(1, 7);
+const stages = DASHBOARD.funnel;
+const published = DASHBOARD.pins.filter((p) => p[2].startsWith("منشور")).length;
+const pct = Math.round((published / DASHBOARD.pins.length) * 100);
 ---
 
 <Base
@@ -16,12 +21,39 @@ import { DASHBOARD } from "../data/dashboard";
     <h1>لوحة تحكم UTG</h1>
     <p class="fine">آخر تحديث: {DASHBOARD.updated} · صفحة مخفية — لا تشارك رابطها</p>
 
-    <h2>القمع</h2>
+    <div class="grid grid-3" style="margin-top:1.5rem">
+      {kpis.map((k) => (
+        <article class="card">
+          <p class="limit">{k.label}</p>
+          <h3 style="font-size:2rem">{k.value ?? "—"}</h3>
+        </article>
+      ))}
+    </div>
+
+    <h2 style="margin-top:2.5rem">تقدّم نشر الـPins</h2>
+    <p>{published} من {DASHBOARD.pins.length} منشورة ومتحقق منها ({pct}٪) — الباقي مجدول حتى 21 ديسمبر، والفحص الشامل صباح 22 ديسمبر.</p>
+    <div style="height:14px;border-radius:999px;background:rgba(127,127,127,.25);overflow:hidden;margin-top:.6rem">
+      <div style={`height:100%;width:${pct}%;background:#a3e635;border-radius:999px`}></div>
+    </div>
+
+    <h2 style="margin-top:2.5rem">القمع الكامل</h2>
     <div class="grid grid-3" style="margin-top:1rem">
-      {DASHBOARD.funnel.map((stage) => (
+      {stages.map((stage) => (
         <article class="card">
           <p class="limit">{stage.label}</p>
           <h3>{stage.value ?? "بانتظار الأرقام"}</h3>
+        </article>
+      ))}
+    </div>
+    <p class="fine" style="margin-top:.8rem">معدل النقر الخارجي: 4 من 46 انطباع = 8.7٪ · الانطباعات +48٪ عن القياس السابق.</p>
+
+    <h2 style="margin-top:2.5rem">فيديو البرومو عبر القنوات</h2>
+    <p>نُشر 17–18 ديسمبر على سبع قنوات — أرقامه تُقاس في فحص الليلة وتُسجَّل في لوحة Muse.</p>
+    <div class="grid grid-3" style="margin-top:1rem">
+      {DASHBOARD.channels.map(([name, url]) => (
+        <article class="card">
+          <h3><a href={url} target="_blank" rel="noopener">{name}</a></h3>
+          <p class="fine">بانتظار أرقام فحص الليلة</p>
         </article>
       ))}
     </div>
@@ -30,7 +62,7 @@ import { DASHBOARD } from "../data/dashboard";
     <div class="grid grid-3" style="margin-top:1rem">
       {DASHBOARD.pins.map(([n, title, when]) => (
         <article class="card">
-          <p class="limit">Pin {n}</p>
+          <p class="limit">Pin {n} {when.startsWith("منشور") ? "✅" : "🕐"}</p>
           <h3>{title}</h3>
           <p>{when}</p>
         </article>
