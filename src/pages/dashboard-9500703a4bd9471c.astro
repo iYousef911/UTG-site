@@ -45,15 +45,15 @@ const pct = Math.round((published / DASHBOARD.pins.length) * 100);
         </article>
       ))}
     </div>
-    <p class="fine" style="margin-top:.8rem">معدل النقر الخارجي: 4 من 46 انطباع = 8.7٪ · الانطباعات +48٪ عن القياس السابق.</p>
+    <p class="fine" style="margin-top:.8rem">الأرقام أعلاه آخر قياس فعلي بتاريخ {DASHBOARD.updated} — المراحل غير المقروءة تبقى «بانتظار الأرقام».</p>
 
     <h2 style="margin-top:2.5rem">فيديو البرومو عبر القنوات</h2>
-    <p>نُشر 17–18 ديسمبر على سبع قنوات — أرقامه تُقاس في فحص الليلة وتُسجَّل في لوحة Muse.</p>
+    <p>نُشر 17–18 ديسمبر على سبع قنوات — أرقامه آخر قياس مسجل في لوحة Muse بتاريخ {DASHBOARD.updated}.</p>
     <div class="grid grid-3" style="margin-top:1rem">
       {DASHBOARD.channels.map(([name, url]) => (
         <article class="card">
           <h3><a href={url} target="_blank" rel="noopener">{name}</a></h3>
-          <p class="fine">بانتظار أرقام فحص الليلة</p>
+          <p class="fine">آخر أرقام مقاسة في لوحة Muse</p>
         </article>
       ))}
     </div>
