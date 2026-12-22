@@ -30,7 +30,7 @@ export interface Guide {
   products?: GuideProduct[];
 }
 
-export const GUIDES_UPDATED = "December 13, 2026";
+export const GUIDES_UPDATED = "2026-12-22";
 
 export const guides: Guide[] = [
   {
@@ -756,6 +756,96 @@ export const guides: Guide[] = [
       },
     ],
     related: ["gaming-setup-essentials", "cozy-games", "upcoming-switch-2-games-2027"],
+  },
+  {
+    slug: "game-releases-february-2027",
+    titleEn: "February 2027 Game Releases",
+    titleAr: "إصدارات ألعاب فبراير 2027",
+    description:
+      "February 2027 game release calendar: Metro 2039, Tomb Raider: Legacy of Atlantis, Witchfire 1.0, Persona 4 Revival and Fable, with dates to track in UTG.",
+    kicker: "Release calendar",
+    introEn: [
+      "February 2027 is the month the year really starts: a Metro sequel, Lara Croft's Atlantis remake, Witchfire leaving early access, the Persona 4 remake and Playground's Fable reboot all land within three weeks.",
+      "Save the dates below and follow the games in UTG for countdowns and launch-day alerts. Dates can move — check the publisher or store page as each launch gets close. Persona 4 Revival's Switch 2 version follows later, on May 20, 2027.",
+    ],
+    introAr: [
+      "فبراير 2027 هو بداية السنة فعليًا: جزء Metro جديد، وريميك Tomb Raider، وإطلاق Witchfire الكامل، وريميك Persona 4، وعودة Fable — كلها خلال ثلاثة أسابيع.",
+      "احفظ التواريخ وتابع الألعاب في UTG ليصلك تنبيه يوم الإصدار. التواريخ قابلة للتغيير، ونسخة Persona 4 Revival على Switch 2 تأتي لاحقًا في 20 مايو 2027.",
+    ],
+    items: [
+      { name: "Metro 2039", meta: "Feb 4, 2027 · PS5, Xbox, PC", noteEn: "4A Games returns to the tunnels with a new survival-horror chapter.", noteAr: "عودة إلى أنفاق Metro بفصل رعب وبقاء جديد." },
+      { name: "Tomb Raider: Legacy of Atlantis", meta: "Feb 12, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "Lara Croft's original Atlantis adventure, rebuilt for modern hardware.", noteAr: "مغامرة أتلانتس الأصلية معاد بناؤها للأجهزة الحديثة." },
+      { name: "Witchfire 1.0", meta: "Feb 16, 2027 · PC", noteEn: "The dark-fantasy FPS leaves early access with its full 1.0 launch.", noteAr: "لعبة تصويب وفانتازيا مظلمة تغادر الوصول المبكر بإطلاق كامل." },
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027 · PS5, Xbox, PC (Switch 2 May 20)", noteEn: "Atlus remakes the Inaba mystery; reported Game Pass day one.", noteAr: "ريميك غموض Inaba من Atlus، ومتوقع على Game Pass من أول يوم." },
+      { name: "Fable", meta: "Feb 23, 2027 · PS5, Xbox, PC", noteEn: "Playground's Albion reboot; reported Game Pass day one, premium early access Feb 18.", noteAr: "عودة عالم Albion، ومتوقع على Game Pass من أول يوم." },
+    ],
+    related: ["game-releases-january-2027", "game-releases-march-2027", "upcoming-rpg-games-2027"],
+    affiliate: true,
+    products: [
+      { name: "PlayStation DualSense Wireless Controller (KSA, White)", asin: "B0CSKR81S2", image: "/assets/products/B0CSKR81S2.jpg", priceSar: "SAR 318.26", rating: "4.5", reviews: "3,132", blurbEn: "A spare DualSense so launch week never stops for a dead battery.", blurbAr: "يد DualSense إضافية عشان أسبوع الإصدارات ما يوقف على بطارية." },
+      { name: "Xbox Core Controller — Carbon Black", asin: "B08DF248LD", image: "/assets/products/B08DF248LD.jpg", priceSar: "SAR 239", rating: "4.6", reviews: "27,812", blurbEn: "The standard Xbox pad for Fable and Persona on Series X|S and PC.", blurbAr: "يد إكس بوكس الأساسية لألعاب فبراير على السيريس والكمبيوتر." },
+      { name: "Razer BlackShark V2 X Gaming Headset", asin: "B086PKMZ21", image: "/assets/products/B086PKMZ21.jpg", priceSar: "SAR 159.29", rating: "4.0", reviews: "19,562", blurbEn: "Budget 7.1 headset — Metro's tunnels deserve good audio.", blurbAr: "سماعة اقتصادية بصوت محيطي، وأنفاق Metro تستاهل صوتًا جيدًا." },
+    ],
+  },
+  {
+    slug: "game-releases-march-2027",
+    titleEn: "March 2027 Game Releases",
+    titleAr: "إصدارات ألعاب مارس 2027",
+    description:
+      "March 2027 game release calendar: Kirby and the World Beyond, Wo Long 2, Grave Seasons, The Duskbloods and 007 First Light on Switch 2.",
+    kicker: "Release calendar",
+    introEn: [
+      "March 2027 belongs to Nintendo and Team Ninja: a free-roaming 3D Kirby and Wo Long 2 share March 4, then FromSoftware's The Duskbloods and Bond's Switch 2 debut share March 18, with the cozy-horror farming sim Grave Seasons in between.",
+      "Follow the dates in UTG so launch day never sneaks up on you. Release dates can move, so confirm on the publisher or store page near launch.",
+    ],
+    introAr: [
+      "مارس 2027 شهر نينتندو وTeam Ninja: لعبة Kirby ثلاثية الأبعاد وWo Long 2 في 4 مارس، ثم The Duskbloods و007 First Light على Switch 2 في 18 مارس، وبينهما Grave Seasons.",
+      "تابع التواريخ في UTG ليصلك تنبيه يوم الإصدار، وتأكد من صفحة الناشر قبل الإطلاق لأن التواريخ قد تتغير.",
+    ],
+    items: [
+      { name: "Kirby and the World Beyond", meta: "Mar 4, 2027 · Switch 2", noteEn: "Kirby's first free-roaming 3D adventure, built for Switch 2.", noteAr: "أول مغامرة Kirby ثلاثية الأبعاد بعالم مفتوح على Switch 2." },
+      { name: "Wo Long 2: Wings of Ember", meta: "Mar 4, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "Team Ninja's soulslike sequel; reported Game Pass day one.", noteAr: "جزء جديد من لعبة السولز لايك، ومتوقع على Game Pass من أول يوم." },
+      { name: "Grave Seasons", meta: "Mar 9, 2027 · PS5, Xbox, Switch, PC", noteEn: "A farming life sim with a dark mystery underneath.", noteAr: "محاكاة مزرعة وحياة هادئة تحتها لغز مظلم." },
+      { name: "The Duskbloods", meta: "Mar 18, 2027 · Switch 2", noteEn: "FromSoftware's gothic multiplayer exclusive for Switch 2.", noteAr: "لعبة FromSoftware القوطية الحصرية على Switch 2." },
+      { name: "007 First Light", meta: "Mar 18, 2027 · Switch 2 version", noteEn: "Bond's origin story reaches Switch 2 (already out on other platforms).", noteAr: "قصة بداية جيمس بوند تصل إلى Switch 2." },
+    ],
+    related: ["game-releases-february-2027", "upcoming-switch-2-games-2027", "upcoming-horror-games-2027"],
+    affiliate: true,
+    products: [
+      { name: "Nintendo Switch 2 Pro Controller (KSA)", asin: "B0F4DX8WKH", image: "/assets/products/B0F4DX8WKH.jpg", priceSar: "SAR 359", rating: "4.8", reviews: "46", blurbEn: "The pro pad for Kirby and The Duskbloods marathon sessions.", blurbAr: "يد الاحتراف لجلسات Kirby وThe Duskbloods الطويلة." },
+      { name: "SanDisk microSD Express 256GB", asin: "B0DFQGVLYF", image: "/assets/products/B0DFQGVLYF.jpg", priceSar: "SAR 285", rating: "4.7", reviews: "1,198", blurbEn: "March alone adds four Switch 2 games — storage fills fast.", blurbAr: "مارس وحده يضيف أربع ألعاب Switch 2، والتخزين يمتلئ بسرعة." },
+      { name: "PlayStation DualSense Wireless Controller (KSA, White)", asin: "B0CSKR81S2", image: "/assets/products/B0CSKR81S2.jpg", priceSar: "SAR 318.26", rating: "4.5", reviews: "3,132", blurbEn: "For Wo Long 2 and Grave Seasons on PS5.", blurbAr: "لألعاب Wo Long 2 وGrave Seasons على بلايستيشن 5." },
+    ],
+  },
+  {
+    slug: "q1-2027-game-releases",
+    titleEn: "Q1 2027 Game Releases: January to March",
+    titleAr: "إصدارات ألعاب الربع الأول 2027",
+    description:
+      "The biggest Q1 2027 game releases from January to March: Stranger Than Heaven, Metroid Ravenous, Persona 4 Revival, Fable and The Duskbloods.",
+    kicker: "Release calendar",
+    introEn: [
+      "The first quarter of 2027 is stacked end to end: January's crime drama and Metroid, February's Persona and Fable double-header, and March's FromSoftware exclusive. This is the short list worth wishlisting now.",
+      "Follow each game in UTG for countdowns and launch alerts, and treat every date as a plan that can move until the publisher locks it in.",
+    ],
+    introAr: [
+      "الربع الأول من 2027 مزدحم من أوله لآخره: دراما جريمة وMetroid في يناير، وPersona وFable في فبراير، وحصرية FromSoftware في مارس.",
+      "تابع كل لعبة في UTG للعد التنازلي وتنبيه الإصدار، واعتبر كل تاريخ قابلًا للتغيير حتى يؤكده الناشر.",
+    ],
+    items: [
+      { name: "Stranger Than Heaven", meta: "Jan 15, 2027", noteEn: "RGG Studio's period crime drama opens the year.", noteAr: "دراما جريمة تاريخية تفتتح السنة." },
+      { name: "Metroid Ravenous", meta: "Jan 28, 2027 · Switch 2", noteEn: "A new 2D Metroid and January's biggest Nintendo release.", noteAr: "مغامرة Metroid جديدة وأبرز إصدار نينتندو في يناير." },
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027 · PS5, Xbox, PC", noteEn: "The Inaba mystery remade; Switch 2 version May 20, 2027.", noteAr: "ريميك غموض Inaba، ونسخة Switch 2 في 20 مايو 2027." },
+      { name: "Fable", meta: "Feb 23, 2027 · PS5, Xbox, PC", noteEn: "Albion returns in Playground's open-world reboot.", noteAr: "عودة عالم Albion في إعادة إطلاق بعالم مفتوح." },
+      { name: "The Duskbloods", meta: "Mar 18, 2027 · Switch 2", noteEn: "FromSoftware closes the quarter with a Switch 2 exclusive.", noteAr: "FromSoftware تختم الربع بحصرية على Switch 2." },
+    ],
+    related: ["game-releases-january-2027", "game-releases-february-2027", "game-releases-march-2027"],
+    affiliate: true,
+    products: [
+      { name: "Razer BlackShark V2 X Gaming Headset", asin: "B086PKMZ21", image: "/assets/products/B086PKMZ21.jpg", priceSar: "SAR 159.29", rating: "4.0", reviews: "19,562", blurbEn: "One headset for every platform in this calendar.", blurbAr: "سماعة واحدة لكل منصات هذا التقويم." },
+      { name: "Logitech G502 HERO Gaming Mouse", asin: "B07GS6ZB7T", image: "/assets/products/B07GS6ZB7T.jpg", priceSar: "SAR 124", rating: "4.5", reviews: "39,738", blurbEn: "A proven PC mouse for the quarter's PC launches.", blurbAr: "فأرة كمبيوتر مجربة لإصدارات الربع على PC." },
+      { name: "Clair Obscur: Expedition 33 (PS5)", asin: "B0F5BMSKYY", image: "/assets/products/B0F5BMSKYY.jpg", priceSar: "SAR 227.36", rating: "4.6", reviews: "100", blurbEn: "The RPG to finish before Persona and Fable arrive.", blurbAr: "لعبة تقمّص الأدوار التي تنهيها قبل وصول Persona وFable." },
+    ],
   },
 ];
 
