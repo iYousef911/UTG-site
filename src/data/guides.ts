@@ -3,6 +3,8 @@ export interface GuideItem {
   meta: string;
   noteEn: string;
   noteAr: string;
+  image?: string;
+  imageCredit?: string;
 }
 
 export interface GuideProduct {
@@ -49,9 +51,9 @@ export const guides: Guide[] = [
       "احفظ التواريخ وتابع الألعاب في تطبيق UTG ليصلك تنبيه يوم الإصدار. التواريخ قابلة للتغيير، فتحقق من صفحة الناشر أو المتجر قبل الإطلاق.",
     ],
     items: [
-      { name: "Stranger Than Heaven", meta: "Jan 15, 2027", noteEn: "RGG Studio's period crime drama kicks off the month — one for Like a Dragon fans.", noteAr: "دراما جريمة تاريخية من استوديو Like a Dragon تفتتح الشهر." },
+      { name: "Stranger Than Heaven", meta: "Jan 15, 2027", noteEn: "RGG Studio's period crime drama kicks off the month — one for Like a Dragon fans.", noteAr: "دراما جريمة تاريخية من استوديو Like a Dragon تفتتح الشهر." , image: "/assets/games/stranger-than-heaven.jpg", imageCredit: "Image: SEGA / Ryu Ga Gotoku Studio press kit" },
       { name: "Metroid Ravenous", meta: "Jan 28, 2027 · Switch 2", noteEn: "A new 2D Metroid adventure and the month's biggest Nintendo release.", noteAr: "مغامرة Metroid ثنائية الأبعاد جديدة وأبرز إصدار نينتندو في الشهر." },
-      { name: "Witchbrook", meta: "Jan 28, 2027", noteEn: "A cozy witch-school life sim for players who want a slower January.", noteAr: "لعبة حياة هادئة في مدرسة ساحرات لمن يفضل إيقاعًا أبطأ." },
+      { name: "Witchbrook", meta: "Jan 28, 2027", noteEn: "A cozy witch-school life sim for players who want a slower January.", noteAr: "لعبة حياة هادئة في مدرسة ساحرات لمن يفضل إيقاعًا أبطأ." , image: "/assets/games/witchbrook.jpg", imageCredit: "Image: Chucklefish press kit" },
       { name: "Until Dawn 2", meta: "Jan 28, 2027", noteEn: "The choice-driven horror series returns — expect branching scares and hard decisions.", noteAr: "عودة سلسلة الرعب القائمة على القرارات، مع نهايات متفرعة." },
       { name: "Tropico 7", meta: "Jan 28, 2027", noteEn: "El Presidente is back: build, rule and occasionally misrule your island nation.", noteAr: "عودة لعبة بناء وإدارة الجزر الشهيرة بجزء جديد." },
     ],
@@ -106,9 +108,9 @@ export const guides: Guide[] = [
       "ضيف ما يناسب منصاتك لقائمة الأمنيات وتابعه في UTG للعد التنازلي وتنبيهات الأسعار، وتذكر أن تواريخ الألعاب الكبيرة هي الأكثر عرضة للتأجيل.",
     ],
     items: [
-      { name: "Persona 4 Revival", meta: "Feb 18, 2027", noteEn: "Atlus remakes its beloved small-town mystery RPG for a new generation.", noteAr: "ريميك للعبة تقمّص أدوار وغموض محبوبة من Atlus." },
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027", noteEn: "Atlus remakes its beloved small-town mystery RPG for a new generation.", noteAr: "ريميك للعبة تقمّص أدوار وغموض محبوبة من Atlus." , image: "/assets/games/persona-4-revival.jpg", imageCredit: "Image: ATLUS / SEGA press kit" },
       { name: "Fable", meta: "Feb 23, 2027", noteEn: "Playground's fantasy reboot brings Albion back with modern open-world RPG scale.", noteAr: "عودة عالم Albion في إعادة إطلاق طموحة للسلسلة." },
-      { name: "Final Fantasy VII Revelation", meta: "Apr 8, 2027", noteEn: "The final part of the FFVII remake trilogy — the story's long-awaited conclusion.", noteAr: "الجزء الأخير من ثلاثية ريميك Final Fantasy VII." },
+      { name: "Final Fantasy VII Revelation", meta: "Apr 8, 2027", noteEn: "The final part of the FFVII remake trilogy — the story's long-awaited conclusion.", noteAr: "الجزء الأخير من ثلاثية ريميك Final Fantasy VII." , image: "/assets/games/final-fantasy-vii-revelation.jpg", imageCredit: "Image: Square Enix press kit" },
       { name: "God of War Laufey", meta: "May 20, 2027 · PS5", noteEn: "A new God of War chapter putting Faye at the center of the saga.", noteAr: "فصل جديد من God of War يضع Faye في قلب القصة." },
       { name: "Resident Evil Veronica", meta: "2027", noteEn: "Capcom's remake of the Code: Veronica chapter, dated only to the year so far.", noteAr: "ريميك Capcom لفصل Code: Veronica، بلا يوم محدد بعد." },
     ],
@@ -773,10 +775,10 @@ export const guides: Guide[] = [
       "احفظ التواريخ وتابع الألعاب في UTG ليصلك تنبيه يوم الإصدار. التواريخ قابلة للتغيير، ونسخة Persona 4 Revival على Switch 2 تأتي لاحقًا في 20 مايو 2027.",
     ],
     items: [
-      { name: "Metro 2039", meta: "Feb 4, 2027 · PS5, Xbox, PC", noteEn: "4A Games returns to the tunnels with a new survival-horror chapter.", noteAr: "عودة إلى أنفاق Metro بفصل رعب وبقاء جديد." },
+      { name: "Metro 2039", meta: "Feb 4, 2027 · PS5, Xbox, PC", noteEn: "4A Games returns to the tunnels with a new survival-horror chapter.", noteAr: "عودة إلى أنفاق Metro بفصل رعب وبقاء جديد." , image: "/assets/games/metro-2039.jpg", imageCredit: "Image: Deep Silver / 4A Games press kit" },
       { name: "Tomb Raider: Legacy of Atlantis", meta: "Feb 12, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "Lara Croft's original Atlantis adventure, rebuilt for modern hardware.", noteAr: "مغامرة أتلانتس الأصلية معاد بناؤها للأجهزة الحديثة." },
-      { name: "Witchfire 1.0", meta: "Feb 16, 2027 · PC", noteEn: "The dark-fantasy FPS leaves early access with its full 1.0 launch.", noteAr: "لعبة تصويب وفانتازيا مظلمة تغادر الوصول المبكر بإطلاق كامل." },
-      { name: "Persona 4 Revival", meta: "Feb 18, 2027 · PS5, Xbox, PC (Switch 2 May 20)", noteEn: "Atlus remakes the Inaba mystery; reported Game Pass day one.", noteAr: "ريميك غموض Inaba من Atlus، ومتوقع على Game Pass من أول يوم." },
+      { name: "Witchfire 1.0", meta: "Feb 16, 2027 · PC", noteEn: "The dark-fantasy FPS leaves early access with its full 1.0 launch.", noteAr: "لعبة تصويب وفانتازيا مظلمة تغادر الوصول المبكر بإطلاق كامل." , image: "/assets/games/witchfire.jpg", imageCredit: "Image: The Astronauts press kit" },
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027 · PS5, Xbox, PC (Switch 2 May 20)", noteEn: "Atlus remakes the Inaba mystery; reported Game Pass day one.", noteAr: "ريميك غموض Inaba من Atlus، ومتوقع على Game Pass من أول يوم." , image: "/assets/games/persona-4-revival.jpg", imageCredit: "Image: ATLUS / SEGA press kit" },
       { name: "Fable", meta: "Feb 23, 2027 · PS5, Xbox, PC", noteEn: "Playground's Albion reboot; reported Game Pass day one, premium early access Feb 18.", noteAr: "عودة عالم Albion، ومتوقع على Game Pass من أول يوم." },
     ],
     related: ["game-releases-january-2027", "game-releases-march-2027", "upcoming-rpg-games-2027"],
@@ -804,10 +806,10 @@ export const guides: Guide[] = [
     ],
     items: [
       { name: "Kirby and the World Beyond", meta: "Mar 4, 2027 · Switch 2", noteEn: "Kirby's first free-roaming 3D adventure, built for Switch 2.", noteAr: "أول مغامرة Kirby ثلاثية الأبعاد بعالم مفتوح على Switch 2." },
-      { name: "Wo Long 2: Wings of Ember", meta: "Mar 4, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "Team Ninja's soulslike sequel; reported Game Pass day one.", noteAr: "جزء جديد من لعبة السولز لايك، ومتوقع على Game Pass من أول يوم." },
-      { name: "Grave Seasons", meta: "Mar 9, 2027 · PS5, Xbox, Switch, PC", noteEn: "A farming life sim with a dark mystery underneath.", noteAr: "محاكاة مزرعة وحياة هادئة تحتها لغز مظلم." },
-      { name: "The Duskbloods", meta: "Mar 18, 2027 · Switch 2", noteEn: "FromSoftware's gothic multiplayer exclusive for Switch 2.", noteAr: "لعبة FromSoftware القوطية الحصرية على Switch 2." },
-      { name: "007 First Light", meta: "Mar 18, 2027 · Switch 2 version", noteEn: "Bond's origin story reaches Switch 2 (already out on other platforms).", noteAr: "قصة بداية جيمس بوند تصل إلى Switch 2." },
+      { name: "Wo Long 2: Wings of Ember", meta: "Mar 4, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "Team Ninja's soulslike sequel; reported Game Pass day one.", noteAr: "جزء جديد من لعبة السولز لايك، ومتوقع على Game Pass من أول يوم." , image: "/assets/games/wo-long-2.jpg", imageCredit: "Image: Koei Tecmo press kit" },
+      { name: "Grave Seasons", meta: "Mar 9, 2027 · PS5, Xbox, Switch, PC", noteEn: "A farming life sim with a dark mystery underneath.", noteAr: "محاكاة مزرعة وحياة هادئة تحتها لغز مظلم." , image: "/assets/games/grave-seasons.jpg", imageCredit: "Image: Blumhouse Games press kit" },
+      { name: "The Duskbloods", meta: "Mar 18, 2027 · Switch 2", noteEn: "FromSoftware's gothic multiplayer exclusive for Switch 2.", noteAr: "لعبة FromSoftware القوطية الحصرية على Switch 2." , image: "/assets/games/the-duskbloods.jpg", imageCredit: "Image: ©2026 FromSoftware, Inc. — press kit" },
+      { name: "007 First Light", meta: "Mar 18, 2027 · Switch 2 version", noteEn: "Bond's origin story reaches Switch 2 (already out on other platforms).", noteAr: "قصة بداية جيمس بوند تصل إلى Switch 2." , image: "/assets/games/007-first-light.jpg", imageCredit: "Image: IO Interactive press kit" },
     ],
     related: ["game-releases-february-2027", "upcoming-switch-2-games-2027", "upcoming-horror-games-2027"],
     affiliate: true,
@@ -833,11 +835,11 @@ export const guides: Guide[] = [
       "تابع كل لعبة في UTG للعد التنازلي وتنبيه الإصدار، واعتبر كل تاريخ قابلًا للتغيير حتى يؤكده الناشر.",
     ],
     items: [
-      { name: "Stranger Than Heaven", meta: "Jan 15, 2027", noteEn: "RGG Studio's period crime drama opens the year.", noteAr: "دراما جريمة تاريخية تفتتح السنة." },
+      { name: "Stranger Than Heaven", meta: "Jan 15, 2027", noteEn: "RGG Studio's period crime drama opens the year.", noteAr: "دراما جريمة تاريخية تفتتح السنة." , image: "/assets/games/stranger-than-heaven.jpg", imageCredit: "Image: SEGA / Ryu Ga Gotoku Studio press kit" },
       { name: "Metroid Ravenous", meta: "Jan 28, 2027 · Switch 2", noteEn: "A new 2D Metroid and January's biggest Nintendo release.", noteAr: "مغامرة Metroid جديدة وأبرز إصدار نينتندو في يناير." },
-      { name: "Persona 4 Revival", meta: "Feb 18, 2027 · PS5, Xbox, PC", noteEn: "The Inaba mystery remade; Switch 2 version May 20, 2027.", noteAr: "ريميك غموض Inaba، ونسخة Switch 2 في 20 مايو 2027." },
+      { name: "Persona 4 Revival", meta: "Feb 18, 2027 · PS5, Xbox, PC", noteEn: "The Inaba mystery remade; Switch 2 version May 20, 2027.", noteAr: "ريميك غموض Inaba، ونسخة Switch 2 في 20 مايو 2027." , image: "/assets/games/persona-4-revival.jpg", imageCredit: "Image: ATLUS / SEGA press kit" },
       { name: "Fable", meta: "Feb 23, 2027 · PS5, Xbox, PC", noteEn: "Albion returns in Playground's open-world reboot.", noteAr: "عودة عالم Albion في إعادة إطلاق بعالم مفتوح." },
-      { name: "The Duskbloods", meta: "Mar 18, 2027 · Switch 2", noteEn: "FromSoftware closes the quarter with a Switch 2 exclusive.", noteAr: "FromSoftware تختم الربع بحصرية على Switch 2." },
+      { name: "The Duskbloods", meta: "Mar 18, 2027 · Switch 2", noteEn: "FromSoftware closes the quarter with a Switch 2 exclusive.", noteAr: "FromSoftware تختم الربع بحصرية على Switch 2." , image: "/assets/games/the-duskbloods.jpg", imageCredit: "Image: ©2026 FromSoftware, Inc. — press kit" },
     ],
     related: ["game-releases-january-2027", "game-releases-february-2027", "game-releases-march-2027"],
     affiliate: true,

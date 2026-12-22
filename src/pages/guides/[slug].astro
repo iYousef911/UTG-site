@@ -59,6 +59,12 @@ const jsonLd = {
           <li class="card guide-item">
             <span class="guide-rank" aria-hidden="true">{i + 1}</span>
             <div>
+              {item.image && (
+                <figure class="guide-item-figure">
+                  <img src={item.image} alt={item.name} loading="lazy" />
+                  {item.imageCredit && <figcaption class="fine">{item.imageCredit}</figcaption>}
+                </figure>
+              )}
               <div class="guide-item-head">
                 <h2>{item.name}</h2>
                 <span class="guide-meta">{item.meta}</span>
@@ -177,6 +183,11 @@ const jsonLd = {
       )
     }
   </section>
+  <style>
+    .guide-item-figure { margin: 0 0 0.75rem; }
+    .guide-item-figure img { width: 100%; height: auto; border-radius: 12px; display: block; }
+    .guide-item-figure figcaption { margin-top: 0.35rem; }
+  </style>
 </Base>
 
 <style>
