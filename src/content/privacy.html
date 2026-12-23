@@ -1,6 +1,7 @@
 <div class="glance">
       <h2>At a glance</h2>
       <ul>
+        <li><strong>Using Android?</strong> The Android app works differently from iOS. See <a href="#android">Android and Wear OS app</a>, which applies where it differs from the rest of this page.</li>
         <li>Sign-in is <strong>optional</strong> (Sign in with Apple, Google, or Firebase). You can use UTG without an account.</li>
         <li>Followed games, favorites, collections, notification preferences, and onboarding answers (goals, platforms, genres) live <strong>on device and in your iCloud</strong> (CloudKit container <code>iCloud.com.ya-techno.UTG-SwitUI</code>).</li>
         <li><strong>Location</strong> is When In Use only — city weather (WeatherKit) and nearby game stores on the map. Not for ads. Not required for the rest of the app.</li>
@@ -41,6 +42,7 @@
         <li><a href="#children">Children</a></li>
         <li><a href="#changes">Changes</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a href="#android">Android and Wear OS app</a></li>
       </ol>
     </nav>
 
@@ -269,5 +271,28 @@
     <p>
     Operator: <strong>Yad3V</strong><br>
     Country: <strong>Saudi Arabia</strong><br>
-    App: UTG – Up To Game Pro · App Store ID 1480143119</p>
+    App: UTG – Up To Game Pro · App Store ID 1480143119 · Google Play package com.yatechno.utg_uptogameproandroid</p>
     <p>Related: <a href="/terms">Terms of Use (EULA)</a> · <a href="/subscription">Subscription Terms</a> · <a href="/delete-account">Delete account</a> · <a href="/cookies">Cookies</a> · <a href="/support">Support</a></p>
+
+    <h2 id="android">27. Android and Wear OS app</h2>
+    <p>This section describes UTG for Android and Wear OS. Where it differs from the sections above, this section applies to the Android app. The rest of the policy (sharing, security, transfers, your rights, children, contact) applies to both.</p>
+    <p><strong>What the Android app does not do:</strong> it shows no ads, does not ask for your location, and does not include Firebase Analytics, Crashlytics, AppsFlyer, OneSignal or Superwall. It does not use iCloud or other Apple services.</p>
+    <table>
+      <thead>
+        <tr><th>Data</th><th>When</th><th>Where it goes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Account: user ID, email, and name and photo if Google supplies them</td><td>Only if you sign in with Google or with email and password</td><td>Firebase Authentication (Google)</td></tr>
+        <tr><td>Followed games and favorites</td><td>When you follow or favorite a game</td><td>Your phone. If you use the UTG watch app, they sync to your watch through Google Play services. Android’s device backup may keep a copy in your Google account</td></tr>
+        <tr><td>Price alerts: game, target price, price history</td><td>When you track a price</td><td>Your phone; also Cloud Firestore (Google) if you are signed in, so they match UTG on iPhone</td></tr>
+        <tr><td>Steam ID, public profile name and picture, game library and playtime</td><td>Only if you connect Steam</td><td>Requested from Steam and kept on your phone; also saved in Cloud Firestore if you are signed in. We never see your Steam password</td></tr>
+        <tr><td>AI requests: what you type, recent messages in that chat, and names of up to 15 games you follow or favorited</td><td>When you use Ask or Chat in Ask UTG</td><td>Our Cloudflare Worker, which sends them to OpenAI for an answer</td></tr>
+        <tr><td>AI reports: the answer you report and the time</td><td>When you tap Report</td><td>Cloud Firestore. We do not attach your account to the report</td></tr>
+        <tr><td>Purchases: subscription status, product and purchase identifiers, and your UTG user ID if signed in</td><td>If UTG Pro is offered and you buy it; the app also checks your Pro status when it opens</td><td>Google Play and RevenueCat. We never receive your card details</td></tr>
+        <tr><td>App settings: installation ID, app version, language and similar technical details</td><td>When the app loads its settings</td><td>Firebase Remote Config (Google)</td></tr>
+      </tbody>
+    </table>
+    <p>On Android, the Chat assistant uses OpenAI. It does not run on your device as it does on iPhone. Please do not put passwords or personal data in your messages.</p>
+    <p><strong>Notifications.</strong> Release reminders and price alerts are created on your phone by the app itself. No push service is used. Turn them off in <strong>UTG → Profile → Notifications</strong> or in Android Settings.</p>
+    <p><strong>Game and store data.</strong> The app gets catalog, price and video data from IGDB, CheapShark, GamerPower, Epic Games, Microsoft, Steam and YouTube. Like any website you visit, those services receive technical data such as your IP address.</p>
+    <p><strong>Deleting your data.</strong> Go to <strong>UTG → Profile → Delete account</strong>, or see <a href="/delete-account">Delete account</a>. You can also email <a class="mail" href="mailto:utg@yadev.tech">utg@yadev.tech</a>. Data kept only on your phone goes when you clear the app’s storage or uninstall it. Deleting your account does not cancel a Google Play subscription.</p>
