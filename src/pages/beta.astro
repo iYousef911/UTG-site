@@ -1,0 +1,79 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../config";
+
+const groupUrl = "https://groups.google.com/d/forum/closed-test-utg";
+const optInUrl =
+  "https://play.google.com/apps/testing/com.yatechno.utg_uptogameproandroid";
+const storeUrl =
+  "https://play.google.com/store/apps/details?id=com.yatechno.utg_uptogameproandroid";
+---
+
+<Base
+  title="Android Beta — Join the Closed Test"
+  description="Help test UTG – Up To Game Pro on Android. Join the Google Group, opt in on Google Play, download the app, and stay opted in for 14 days."
+  path="/beta"
+  current="/beta"
+>
+  <div class="wrap page-hero">
+    <p class="kicker">Android Closed Test</p>
+    <h1>Help test UTG on Android 🎮</h1>
+    <p>
+      UTG – Up To Game Pro is coming to Android, and Google Play requires a
+      closed test with at least <strong>12 testers opted in for 14 days</strong>
+      before public release. Joining takes two minutes — thank you for helping!
+    </p>
+    <p><a href="/ar/beta" lang="ar" hreflang="ar">العربية — صفحة الاختبار</a></p>
+  </div>
+
+  <section class="wrap section">
+    <h2>How to join (4 steps)</h2>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>1. Join the tester group</h3>
+        <p>
+          Join our Google Group with the same Google account you use on your
+          Android phone. This is what gives you access to the test.
+        </p>
+        <p><a class="btn btn-primary" href={groupUrl} target="_blank" rel="noopener">Join the Google Group</a></p>
+      </article>
+      <article class="card">
+        <h3>2. Opt in on Google Play</h3>
+        <p>
+          Open the opt-in link and tap <strong>“Become a tester”</strong>. Use
+          the same Google account as in step 1.
+        </p>
+        <p><a class="btn btn-primary" href={optInUrl} target="_blank" rel="noopener">Become a tester</a></p>
+      </article>
+      <article class="card">
+        <h3>3. Download UTG</h3>
+        <p>
+          After opting in, download UTG from Google Play. If it says the app
+          is not available yet, wait a few minutes and try again.
+        </p>
+        <p><a class="btn btn-ghost" href={storeUrl} target="_blank" rel="noopener">Download on Google Play</a></p>
+      </article>
+      <article class="card">
+        <h3>4. Stay opted in for 14 days</h3>
+        <p>
+          Please keep the app installed and stay opted in for at least
+          <strong>14 continuous days</strong> — leaving and rejoining resets
+          your counter. Open the app a few times and send us any feedback.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2>Send feedback</h2>
+    <p class="intro">
+      Found a bug, a wrong release date, or have a suggestion? Email us at
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a> — tester feedback is
+      part of our Google Play production application, so every message helps.
+    </p>
+    <p class="fine">
+      The closed test is free. UTG does not sell games; catalog and AI data
+      can be wrong — confirm dates and prices on the official store.
+    </p>
+  </section>
+</Base>

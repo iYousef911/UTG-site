@@ -69,7 +69,7 @@ const altLang = isAr ? "en" : "ar";
       )
     }
     {
-      (path === "/download" || path === "/ar/download" || path === "/support" || path === "/ar/support") && (
+      (path === "/download" || path === "/ar/download" || path === "/support" || path === "/ar/support" || path === "/beta" || path === "/ar/beta") && (
         <>
           <link rel="alternate" hreflang={lang} href={canonical} />
           <link rel="alternate" hreflang={altLang} href={`${SITE.url}${altPath === "/" ? "/" : altPath}`} />

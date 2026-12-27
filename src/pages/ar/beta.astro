@@ -1,0 +1,82 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../config";
+
+const groupUrl = "https://groups.google.com/d/forum/closed-test-utg";
+const optInUrl =
+  "https://play.google.com/apps/testing/com.yatechno.utg_uptogameproandroid";
+const storeUrl =
+  "https://play.google.com/store/apps/details?id=com.yatechno.utg_uptogameproandroid";
+---
+
+<Base
+  title="اختبار أندرويد — انضم للاختبار المغلق"
+  description="ساعدنا في اختبار UTG – Up To Game Pro على أندرويد. انضم لمجموعة Google، فعّل الاختبار في Google Play، حمّل التطبيق، وخليك مشترك 14 يوم."
+  path="/ar/beta"
+  current="/ar/beta"
+  lang="ar"
+  dir="rtl"
+  skipLabel="تخطَّ إلى المحتوى"
+>
+  <div class="wrap page-hero">
+    <p class="kicker">اختبار أندرويد المغلق</p>
+    <h1>ساعدنا نختبر UTG على أندرويد 🎮</h1>
+    <p>
+      تطبيق UTG – Up To Game Pro قادم لأندرويد، وGoogle Play يشترط اختبارًا
+      مغلقًا فيه <strong>12 مختبِرًا على الأقل مشتركين لمدة 14 يوم</strong>
+      قبل الإطلاق العام. الانضمام ياخذ دقيقتين — شكرًا لدعمك!
+    </p>
+    <p><a href="/beta" hreflang="en" lang="en">English beta page</a></p>
+  </div>
+
+  <section class="wrap section">
+    <h2>كيف تنضم؟ (4 خطوات)</h2>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>1. انضم لمجموعة المختبِرين</h3>
+        <p>
+          انضم لمجموعة Google بنفس حساب Google اللي تستخدمه في جوال
+          الأندرويد. هذه الخطوة هي اللي تعطيك صلاحية الاختبار.
+        </p>
+        <p><a class="btn btn-primary" href={groupUrl} target="_blank" rel="noopener">انضم لمجموعة Google</a></p>
+      </article>
+      <article class="card">
+        <h3>2. فعّل الاختبار في Google Play</h3>
+        <p>
+          افتح رابط التفعيل واضغط <strong>«Become a tester»</strong> بنفس
+          حساب Google المستخدم في الخطوة الأولى.
+        </p>
+        <p><a class="btn btn-primary" href={optInUrl} target="_blank" rel="noopener">فعّل الاختبار</a></p>
+      </article>
+      <article class="card">
+        <h3>3. حمّل UTG</h3>
+        <p>
+          بعد التفعيل، حمّل التطبيق من Google Play. إذا ظهر أن التطبيق غير
+          متاح بعد، انتظر كم دقيقة وحاول مرة ثانية.
+        </p>
+        <p><a class="btn btn-ghost" href={storeUrl} target="_blank" rel="noopener">حمّل من Google Play</a></p>
+      </article>
+      <article class="card">
+        <h3>4. خليك مشترك 14 يوم</h3>
+        <p>
+          فضلًا خلّي التطبيق مثبّتًا وابقَ مشتركًا لمدة
+          <strong>14 يومًا متواصلة</strong> على الأقل — الخروج والرجوع يصفّر
+          عدّادك. افتح التطبيق كم مرة وأرسل لنا ملاحظاتك.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2>أرسل ملاحظاتك</h2>
+    <p class="intro">
+      لقيت خطأ أو تاريخ إصدار غير صحيح أو عندك اقتراح؟ راسلنا على
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a> — ملاحظات المختبِرين
+      جزء من طلب الإطلاق العام في Google Play، فكل رسالة تفرق.
+    </p>
+    <p class="fine">
+      الاختبار المغلق مجاني. UTG لا يبيع الألعاب؛ أكّد التواريخ والأسعار في
+      المتجر الرسمي.
+    </p>
+  </section>
+</Base>
