@@ -32,7 +32,7 @@ export interface Guide {
   products?: GuideProduct[];
 }
 
-export const GUIDES_UPDATED = "2026-12-22";
+export const GUIDES_UPDATED = "2026-12-28";
 
 export const guides: Guide[] = [
   {
@@ -847,6 +847,97 @@ export const guides: Guide[] = [
       { name: "Razer BlackShark V2 X Gaming Headset", asin: "B086PKMZ21", image: "/assets/products/B086PKMZ21.jpg", priceSar: "SAR 159.29", rating: "4.0", reviews: "19,562", blurbEn: "One headset for every platform in this calendar.", blurbAr: "سماعة واحدة لكل منصات هذا التقويم." },
       { name: "Logitech G502 HERO Gaming Mouse", asin: "B07GS6ZB7T", image: "/assets/products/B07GS6ZB7T.jpg", priceSar: "SAR 124", rating: "4.5", reviews: "39,738", blurbEn: "A proven PC mouse for the quarter's PC launches.", blurbAr: "فأرة كمبيوتر مجربة لإصدارات الربع على PC." },
       { name: "Clair Obscur: Expedition 33 (PS5)", asin: "B0F5BMSKYY", image: "/assets/products/B0F5BMSKYY.jpg", priceSar: "SAR 227.36", rating: "4.6", reviews: "100", blurbEn: "The RPG to finish before Persona and Fable arrive.", blurbAr: "لعبة تقمّص الأدوار التي تنهيها قبل وصول Persona وFable." },
+    ],
+  },
+
+  {
+    slug: "game-releases-april-2027",
+    titleEn: "April 2027 Game Releases",
+    titleAr: "إصدارات ألعاب أبريل 2027",
+    description:
+      "April 2027 game release calendar: Spyro: A Realm Beyond, Exodus, Final Fantasy VII Revelation, Injustice 3 and Lords of the Fallen II, with dates to track in UTG.",
+    kicker: "Release calendar",
+    introEn: [
+      "April 2027 is stacked: Spyro returns April 2, then Exodus (April 7) and Final Fantasy VII Revelation (April 8) land back to back, before Injustice 3 and Lords of the Fallen II close the month.",
+      "Save the dates and follow the games in UTG for countdowns and launch-day alerts. Dates can move — check the publisher or store page as each launch gets close. Spyro is reported day one on Game Pass.",
+    ],
+    introAr: [
+      "أبريل 2027 مزدحم: عودة Spyro في 2 أبريل، ثم Exodus في 7 أبريل وFinal Fantasy VII Revelation في 8 أبريل، وبعدهما Injustice 3 وLords of the Fallen II آخر الشهر.",
+      "احفظ التواريخ وتابع الألعاب في UTG ليصلك تنبيه يوم الإصدار. التواريخ قابلة للتغيير، وSpyro متوقعة على Game Pass من أول يوم.",
+    ],
+    items: [
+      { name: "Spyro: A Realm Beyond", meta: "Apr 2, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "Toys for Bob's open-world Spyro; reported Game Pass day one.", noteAr: "Spyro بعالم مفتوح، ومتوقعة على Game Pass من أول يوم." },
+      { name: "Exodus", meta: "Apr 7, 2027 · PS5, Xbox, PC", noteEn: "Archetype's sci-fi RPG from former BioWare leads.", noteAr: "لعبة تقمّص أدوار وخيال علمي من فريق Archetype.", image: "/assets/games/exodus.jpg", imageCredit: "Image: Wizards of the Coast / Archetype Entertainment press kit" },
+      { name: "Final Fantasy VII Revelation", meta: "Apr 8, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "Square Enix closes the Remake trilogy on all platforms day one.", noteAr: "خاتمة ثلاثية الريميك على كل المنصات من أول يوم.", image: "/assets/games/final-fantasy-vii-revelation.jpg", imageCredit: "Image: Square Enix press kit" },
+      { name: "Injustice 3", meta: "Apr 27, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "NetherRealm's DC fighter returns (premium early access reported Apr 22).", noteAr: "عودة لعبة قتال DC من NetherRealm." },
+      { name: "Lords of the Fallen II", meta: "Apr 29, 2027 · PS5, Xbox, PC", noteEn: "Hexworks' dark action RPG sequel; Switch 2 timing reported separately — check store page.", noteAr: "جزء جديد من لعبة الأكشن المظلمة؛ توقيت Switch 2 يُتحقق منه من صفحة المتجر." },
+    ],
+    related: ["game-releases-march-2027", "game-releases-may-2027", "upcoming-rpg-games-2027"],
+    affiliate: true,
+    products: [
+      { name: "PlayStation DualSense Wireless Controller (KSA, White)", asin: "B0CSKR81S2", image: "/assets/products/B0CSKR81S2.jpg", priceSar: "SAR 318.26", rating: "4.5", reviews: "3,132", blurbEn: "A spare DualSense so April's launch run never stops for a dead battery.", blurbAr: "يد DualSense إضافية عشان إصدارات أبريل ما توقف على بطارية." },
+      { name: "Nintendo Switch 2 Pro Controller (KSA)", asin: "B0F4DX8WKH", image: "/assets/products/B0F4DX8WKH.jpg", priceSar: "SAR 359", rating: "4.8", reviews: "46", blurbEn: "For Spyro, Final Fantasy VII Revelation and Injustice 3 on Switch 2.", blurbAr: "لألعاب Spyro وFinal Fantasy وInjustice 3 على Switch 2." },
+      { name: "Razer BlackShark V2 X Gaming Headset", asin: "B086PKMZ21", image: "/assets/products/B086PKMZ21.jpg", priceSar: "SAR 159.29", rating: "4.0", reviews: "19,562", blurbEn: "Budget 7.1 headset for Exodus and Lords of the Fallen II.", blurbAr: "سماعة اقتصادية بصوت محيطي لألعاب أبريل." },
+    ],
+  },
+  {
+    slug: "game-releases-may-2027",
+    titleEn: "May 2027 Game Releases",
+    titleAr: "إصدارات ألعاب مايو 2027",
+    description:
+      "May 2027 game release calendar: The Eminence in Shadow: Phantom Echoes, God of War Laufey, Persona 4 Revival on Switch 2 and Back 4 Blood 2.",
+    kicker: "Release calendar",
+    introEn: [
+      "May 2027 peaks on May 20: God of War Laufey on PS5 and Persona 4 Revival's Switch 2 edition share the same Thursday, a week before Back 4 Blood 2.",
+      "Follow the dates in UTG so launch day never sneaks up on you. Haunted Paws has a May window only — no firm day yet, so treat it as provisional.",
+    ],
+    introAr: [
+      "ذروة مايو 2027 في 20 مايو: God of War Laufey على PS5 ونسخة Persona 4 Revival على Switch 2 في نفس اليوم، قبل Back 4 Blood 2 بأسبوع.",
+      "تابع التواريخ في UTG ليصلك تنبيه الإصدار. لعبة Haunted Paws لها نافذة مايو فقط بدون يوم مؤكد.",
+    ],
+    items: [
+      { name: "The Eminence in Shadow: Phantom Echoes", meta: "May 13, 2027 · PS5, Switch 2, PC", noteEn: "Action roguelite opening the month.", noteAr: "لعبة أكشن تفتتح الشهر." },
+      { name: "God of War Laufey", meta: "May 20, 2027 · PS5", noteEn: "Santa Monica Studio puts Faye (Laufey) in the lead; PS5 only at launch.", noteAr: "Faye في البطولة، وحصرية PS5 عند الإطلاق." },
+      { name: "Persona 4 Revival (Switch 2)", meta: "May 20, 2027 · Switch 2", noteEn: "Switch 2 edition follows the Feb 18 PS5/Xbox/PC launch.", noteAr: "نسخة Switch 2 بعد إطلاق فبراير على باقي المنصات.", image: "/assets/games/persona-4-revival.jpg", imageCredit: "Image: ATLUS / SEGA press kit" },
+      { name: "Back 4 Blood 2", meta: "May 27, 2027 · PS5, Xbox, PC", noteEn: "Turtle Rock's co-op zombie shooter sequel.", noteAr: "جزء جديد من لعبة الزومبي التعاونية." },
+      { name: "Haunted Paws", meta: "May 2027 window · provisional", noteEn: "Window only — no firm day announced yet.", noteAr: "نافذة إصدار فقط، بدون يوم مؤكد حتى الآن." },
+    ],
+    related: ["game-releases-april-2027", "upcoming-ps5-games-2027", "upcoming-switch-2-games-2027"],
+    affiliate: true,
+    products: [
+      { name: "PlayStation DualSense Wireless Controller (KSA, White)", asin: "B0CSKR81S2", image: "/assets/products/B0CSKR81S2.jpg", priceSar: "SAR 318.26", rating: "4.5", reviews: "3,132", blurbEn: "Ready for God of War Laufey and Back 4 Blood 2 co-op.", blurbAr: "جاهزة لـGod of War ولعب Back 4 Blood 2 التعاوني." },
+      { name: "SanDisk microSD Express 256GB", asin: "B0DFQGVLYF", image: "/assets/products/B0DFQGVLYF.jpg", priceSar: "SAR 285", rating: "4.7", reviews: "1,198", blurbEn: "Persona 4 Revival joins Switch 2 in May — storage fills fast.", blurbAr: "Persona 4 Revival تصل Switch 2 في مايو، والتخزين يمتلئ بسرعة." },
+      { name: "Xbox Core Controller — Carbon Black", asin: "B08DF248LD", image: "/assets/products/B08DF248LD.jpg", priceSar: "SAR 239", rating: "4.6", reviews: "27,812", blurbEn: "The standard Xbox pad for Back 4 Blood 2 on Series X|S and PC.", blurbAr: "يد إكس بوكس الأساسية لـBack 4 Blood 2." },
+    ],
+  },
+  {
+    slug: "spring-2027-game-releases",
+    titleEn: "Spring 2027 Game Releases: April to May",
+    titleAr: "إصدارات ألعاب ربيع 2027",
+    description:
+      "The biggest spring 2027 game releases from April to May: Spyro: A Realm Beyond, Final Fantasy VII Revelation, Injustice 3, God of War Laufey and Back 4 Blood 2.",
+    kicker: "Release calendar",
+    introEn: [
+      "Spring 2027 is the year's first big collision: Spyro, Exodus and Final Fantasy VII Revelation inside one April week, then God of War Laufey and Persona 4 Revival on Switch 2 sharing May 20.",
+      "This is the short list worth wishlisting now. Follow each game in UTG for countdowns, and treat every date as a plan that can move until the publisher locks it in.",
+    ],
+    introAr: [
+      "ربيع 2027 أول ازدحام كبير في السنة: Spyro وExodus وFinal Fantasy VII Revelation في أسبوع واحد من أبريل، ثم God of War Laufey وPersona 4 Revival على Switch 2 في 20 مايو.",
+      "هذي القائمة المختصرة اللي تستحق قائمة الأمنيات. تابع كل لعبة في UTG للعد التنازلي، واعتبر كل تاريخ قابلًا للتغيير.",
+    ],
+    items: [
+      { name: "Spyro: A Realm Beyond", meta: "Apr 2, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "Open-world Spyro; reported Game Pass day one.", noteAr: "Spyro بعالم مفتوح، ومتوقعة على Game Pass من أول يوم." },
+      { name: "Final Fantasy VII Revelation", meta: "Apr 8, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "The Remake trilogy finale, all platforms day one.", noteAr: "خاتمة ثلاثية الريميك على كل المنصات.", image: "/assets/games/final-fantasy-vii-revelation.jpg", imageCredit: "Image: Square Enix press kit" },
+      { name: "Injustice 3", meta: "Apr 27, 2027 · PS5, Xbox, Switch 2, PC", noteEn: "DC's fighting series returns.", noteAr: "عودة سلسلة قتال DC." },
+      { name: "God of War Laufey", meta: "May 20, 2027 · PS5", noteEn: "Faye leads Santa Monica's next chapter.", noteAr: "Faye تقود الفصل الجديد." },
+      { name: "Back 4 Blood 2", meta: "May 27, 2027 · PS5, Xbox, PC", noteEn: "Co-op zombie shooting closes spring.", noteAr: "زومبي تعاوني يختم الربيع." },
+    ],
+    related: ["game-releases-april-2027", "game-releases-may-2027", "biggest-games-2027"],
+    affiliate: true,
+    products: [
+      { name: "Razer BlackShark V2 X Gaming Headset", asin: "B086PKMZ21", image: "/assets/products/B086PKMZ21.jpg", priceSar: "SAR 159.29", rating: "4.0", reviews: "19,562", blurbEn: "One headset for every platform in this calendar.", blurbAr: "سماعة واحدة لكل منصات هذا التقويم." },
+      { name: "Logitech G502 HERO Gaming Mouse", asin: "B07GS6ZB7T", image: "/assets/products/B07GS6ZB7T.jpg", priceSar: "SAR 124", rating: "4.5", reviews: "39,738", blurbEn: "A proven PC mouse for spring's PC launches.", blurbAr: "فأرة كمبيوتر مجربة لإصدارات الربيع على PC." },
+      { name: "Clair Obscur: Expedition 33 (PS5)", asin: "B0F5BMSKYY", image: "/assets/products/B0F5BMSKYY.jpg", priceSar: "SAR 227.36", rating: "4.6", reviews: "100", blurbEn: "The RPG to finish before Final Fantasy VII Revelation arrives.", blurbAr: "لعبة تقمّص الأدوار التي تنهيها قبل وصول Final Fantasy." },
     ],
   },
 ];
